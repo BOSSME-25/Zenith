@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 /** Interest form: the language the family would like Zenith to use with them. */
-export const LANGUAGE_OPTIONS = ["English", "Spanish", "Other"] as const;
+export const LANGUAGE_OPTIONS = ["English", "Spanish"] as const;
 
 /** Interest form: what the family is most looking forward to. Wording from Mariposa. */
 export const LOOKING_FORWARD_OPTIONS = [
@@ -30,7 +30,7 @@ export const familySchema = z.object({
     message: "Please choose a preferred contact method.",
   }),
   preferred_language: z.enum(LANGUAGE_OPTIONS, {
-    message: "Please choose a preferred language.",
+    message: "Please choose a language preference.",
   }),
   looking_forward: z.enum(LOOKING_FORWARD_OPTIONS, {
     message: "Please choose one.",

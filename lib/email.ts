@@ -153,7 +153,7 @@ export async function sendFamilyEmails(data: FamilyEmail) {
       "Expected Grade at Opening": data.expected_grade,
       "Zip Code": data.zip_code,
       "Preferred Contact": data.preferred_contact,
-      "Preferred Language": data.preferred_language || "—",
+      "Language Preference": data.preferred_language || "—",
       "Most Looking Forward To": data.looking_forward || "—",
       "How They Heard": data.how_heard || "—",
     })}`,

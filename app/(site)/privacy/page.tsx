@@ -115,7 +115,7 @@ export default function PrivacyPage() {
               <li>
                 <strong className="font-semibold">Interest list for families:</strong> a parent or guardian&apos;s
                 name, email and optional phone number, the student&apos;s name, current and expected grade,
-                ZIP code, how you prefer to be contacted, your preferred language, what you most look forward
+                ZIP code, how you prefer to be contacted, your language preference, what you most look forward
                 to in high school, and how you heard about us.
               </li>
               <li>

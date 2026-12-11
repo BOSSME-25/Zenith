@@ -85,19 +85,14 @@ export function FamilyForm() {
           </div>
           <FieldError message={fe.preferred_contact} />
         </div>
-      </div>
-      <fieldset>
-        <legend className={labelClass}>Preferred language <span aria-hidden className="text-red-600">*</span></legend>
-        <div className="flex flex-wrap gap-3">
-          {LANGUAGE_OPTIONS.map((o) => (
-            <label key={o} className="flex items-center gap-2 rounded-lg border border-ion bg-white px-3 py-2 cursor-pointer hover:border-eventide">
-              <input type="radio" name="preferred_language" value={o} required className="accent-midnight" />
-              <span className="text-sm text-midnight">{o}</span>
-            </label>
-          ))}
+        <div>
+          <label className={labelClass} htmlFor="preferred_language">Language Preference <span aria-hidden className="text-red-600">*</span></label>
+          <select id="preferred_language" name="preferred_language" required defaultValue="English" className={inputClass}>
+            {LANGUAGE_OPTIONS.map((o) => <option key={o} value={o}>{o}</option>)}
+          </select>
+          <FieldError message={fe.preferred_language} />
         </div>
-        <FieldError message={fe.preferred_language} />
-      </fieldset>
+      </div>
       <fieldset>
         <legend className={labelClass}>
           What aspect of the high school experience are you most looking forward to for your student?{" "}
