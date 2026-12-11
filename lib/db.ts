@@ -106,6 +106,22 @@ export async function safeQuery<T extends QueryResultRow = QueryResultRow>(
   return (await getPool().query<T>(text, values as never[])) as QueryResult<T>;
 }
 
+/**
+ * Columns added to the interest list after it launched. They are also applied
+ * on the fly by the interest form if a submission finds them missing, so a
+ * deploy never loses a family while waiting for /api/init to be run.
+ */
+const FAMILY_COLUMN_MIGRATIONS = [
+  `ALTER TABLE families ADD COLUMN IF NOT EXISTS preferred_language TEXT`,
+  `ALTER TABLE families ADD COLUMN IF NOT EXISTS looking_forward TEXT`,
+];
+
+export async function ensureFamilyColumns(): Promise<void> {
+  if (!isDbConfigured()) return;
+  const p = getPool();
+  for (const stmt of FAMILY_COLUMN_MIGRATIONS) await p.query(stmt);
+}
+
 const CREATE_STATEMENTS = [
   `CREATE TABLE IF NOT EXISTS families (
     id SERIAL PRIMARY KEY,
@@ -120,6 +136,7 @@ const CREATE_STATEMENTS = [
     preferred_contact TEXT NOT NULL,
     how_heard TEXT
   )`,
+  ...FAMILY_COLUMN_MIGRATIONS,
   `CREATE TABLE IF NOT EXISTS community (
     id SERIAL PRIMARY KEY,
     submitted_at TIMESTAMP DEFAULT NOW(),

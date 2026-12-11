@@ -1,5 +1,16 @@
 import { z } from "zod";
 
+/** Interest form: the language the family would like Zenith to use with them. */
+export const LANGUAGE_OPTIONS = ["English", "Spanish", "Other"] as const;
+
+/** Interest form: what the family is most looking forward to. Wording from Mariposa. */
+export const LOOKING_FORWARD_OPTIONS = [
+  "Rigorous academics and advanced coursework",
+  "Athletics and extracurricular activities",
+  "College and career preparation",
+  "A supportive, close-knit community",
+] as const;
+
 export const familySchema = z.object({
   parent_name: z.string().trim().min(2, "Please enter the parent or guardian's name."),
   email: z.string().trim().email("Please enter a valid email."),
@@ -17,6 +28,12 @@ export const familySchema = z.object({
     .regex(/^\d{5}$/, "Zip code must be five digits."),
   preferred_contact: z.enum(["email", "phone", "text"], {
     message: "Please choose a preferred contact method.",
+  }),
+  preferred_language: z.enum(LANGUAGE_OPTIONS, {
+    message: "Please choose a preferred language.",
+  }),
+  looking_forward: z.enum(LOOKING_FORWARD_OPTIONS, {
+    message: "Please choose one.",
   }),
   how_heard: z.string().trim().max(2000).optional().or(z.literal("")),
 });
