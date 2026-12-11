@@ -4,4 +4,4 @@ export const SITE_URL =
 export const SITE_NAME = "Zenith College and Career Prep";
 
 /** The public address for questions from families. Forwards to the school. */
-export const PUBLIC_EMAIL = "admissions@zenithaz.org";
+export const PUBLIC_EMAIL = "admissions@zenithccprep.org";
