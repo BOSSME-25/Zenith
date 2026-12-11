@@ -254,7 +254,7 @@ These are the parts of zenithccprep.org that visitors see. Page wording, photos,
 
 Two features appear across the site: an **"Opening Fall 2027"** band under the header on every page except the homepage (which carries the same message in its main banner), and a floating **Join the Interest List** button that appears as visitors scroll. Visitors can dismiss the button for the rest of their visit.
 
-**The community survey** lives at **zenithccprep.org/get-involved#survey** and is powered by Google Forms (English and Spanish). Responses go to Google, not the admin panel: view them in the response spreadsheet in Google Drive. To change the questions, edit the Google Form directly. Changes appear on the site immediately, with no redeploy.
+**The community survey** (a Google Form) was taken off the site in December 2026 at the school's request. Past responses are still in the response spreadsheet in Google Drive.
 
 ---
 

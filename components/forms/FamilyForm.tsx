@@ -6,6 +6,7 @@ import { FieldError, FormStatus, inputClass, labelClass } from "./FormStatus";
 import { SubmitButton } from "./SubmitButton";
 import { useKeptFormAction } from "@/lib/use-kept-form";
 import { BotFields } from "./BotFields";
+import { LANGUAGE_OPTIONS, LOOKING_FORWARD_OPTIONS } from "@/lib/validators";
 
 export function FamilyForm() {
   const { state, pending, onSubmit } = useKeptFormAction(submitFamilyForm, idleState);
@@ -84,7 +85,29 @@ export function FamilyForm() {
           </div>
           <FieldError message={fe.preferred_contact} />
         </div>
+        <div>
+          <label className={labelClass} htmlFor="preferred_language">Language Preference <span aria-hidden className="text-red-600">*</span></label>
+          <select id="preferred_language" name="preferred_language" required defaultValue="English" className={inputClass}>
+            {LANGUAGE_OPTIONS.map((o) => <option key={o} value={o}>{o}</option>)}
+          </select>
+          <FieldError message={fe.preferred_language} />
+        </div>
       </div>
+      <fieldset>
+        <legend className={labelClass}>
+          What aspect of the high school experience are you most looking forward to for your student?{" "}
+          <span aria-hidden className="text-red-600">*</span>
+        </legend>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {LOOKING_FORWARD_OPTIONS.map((o) => (
+            <label key={o} className="flex items-start gap-2 rounded-lg border border-ion bg-white px-3 py-2.5 cursor-pointer hover:border-eventide">
+              <input type="radio" name="looking_forward" value={o} required className="mt-0.5 accent-midnight" />
+              <span className="text-sm text-midnight leading-snug">{o}</span>
+            </label>
+          ))}
+        </div>
+        <FieldError message={fe.looking_forward} />
+      </fieldset>
       <div>
         <label className={labelClass} htmlFor="how_heard">How did you hear about Zenith?</label>
         <textarea id="how_heard" name="how_heard" rows={3} className={inputClass} />

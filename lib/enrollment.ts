@@ -37,7 +37,12 @@ export const INTEREST_LIST_HREF = "/get-involved#family";
  * form's own "embed" snippet contains, and the public link is the same form on
  * Cognito's page.
  */
-export const COGNITO_EMBED_SRC = "https://www.cognitoforms.com/f/cPPrzcXztUe5Mni8nyJFTQ/58";
+export const COGNITO_FORM_KEY = "cPPrzcXztUe5Mni8nyJFTQ";
+export const COGNITO_FORM_ID = "58";
+/** Seamless embed: the form is drawn into the page itself. Mariposa's preferred code. */
+export const COGNITO_SEAMLESS_SRC = "https://www.cognitoforms.com/f/seamless.js";
+/** Frame embed: used only if the seamless form does not appear. */
+export const COGNITO_EMBED_SRC = `https://www.cognitoforms.com/f/${COGNITO_FORM_KEY}/${COGNITO_FORM_ID}`;
 export const COGNITO_SCRIPT_SRC = "https://www.cognitoforms.com/f/iframe.js";
 export const COGNITO_PUBLIC_URL = "https://www.cognitoforms.com/MariposaConsultingGroup1/ApplyNow";
 export const APPLY_PAGE_PATH = "/apply";

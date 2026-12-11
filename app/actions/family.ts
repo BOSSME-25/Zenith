@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import {
   safeSql,
   isDbConfigured,
+  ensureFamilyColumns,
   submissionsUnavailable,
   SUBMISSIONS_UNAVAILABLE_MESSAGE,
 } from "@/lib/db";
@@ -43,6 +44,8 @@ export async function submitFamilyForm(
     expected_grade: String(formData.get("expected_grade") ?? ""),
     zip_code: String(formData.get("zip_code") ?? ""),
     preferred_contact: String(formData.get("preferred_contact") ?? ""),
+    preferred_language: String(formData.get("preferred_language") ?? ""),
+    looking_forward: String(formData.get("looking_forward") ?? ""),
     how_heard: String(formData.get("how_heard") ?? ""),
   };
 
@@ -62,10 +65,18 @@ export async function submitFamilyForm(
 
   try {
     if (isDbConfigured()) {
-      await safeSql`
-        INSERT INTO families (parent_name, email, phone, student_name, current_grade, expected_grade, zip_code, preferred_contact, how_heard)
-        VALUES (${data.parent_name}, ${data.email}, ${data.phone || null}, ${data.student_name}, ${data.current_grade}, ${data.expected_grade}, ${data.zip_code}, ${data.preferred_contact}, ${data.how_heard || null})
+      const insert = () => safeSql`
+        INSERT INTO families (parent_name, email, phone, student_name, current_grade, expected_grade, zip_code, preferred_contact, preferred_language, looking_forward, how_heard)
+        VALUES (${data.parent_name}, ${data.email}, ${data.phone || null}, ${data.student_name}, ${data.current_grade}, ${data.expected_grade}, ${data.zip_code}, ${data.preferred_contact}, ${data.preferred_language}, ${data.looking_forward}, ${data.how_heard || null})
       `;
+      try {
+        await insert();
+      } catch (err) {
+        // 42703 = undefined column: the new columns have not been added yet.
+        if ((err as { code?: string }).code !== "42703") throw err;
+        await ensureFamilyColumns();
+        await insert();
+      }
       revalidatePath("/admin/families");
       revalidatePath("/admin");
     }
@@ -78,6 +89,8 @@ export async function submitFamilyForm(
       expected_grade: data.expected_grade,
       zip_code: data.zip_code,
       preferred_contact: data.preferred_contact,
+      preferred_language: data.preferred_language,
+      looking_forward: data.looking_forward,
       how_heard: data.how_heard || null,
     });
     return {

@@ -21,6 +21,8 @@ type Row = {
   expected_grade: string;
   zip_code: string;
   preferred_contact: string;
+  preferred_language?: string | null;
+  looking_forward?: string | null;
   how_heard: string | null;
 };
 
@@ -33,6 +35,8 @@ const headers: ColumnHeader[] = [
   { label: "Expected" },
   { label: "Zip" },
   { label: "Prefers" },
+  { label: "Language" },
+  { label: "Looking forward to" },
 ];
 
 export default async function AdminFamiliesPage() {
@@ -48,6 +52,8 @@ export default async function AdminFamiliesPage() {
       `${r.expected_grade}th`,
       r.zip_code,
       r.preferred_contact,
+      r.preferred_language || "—",
+      r.looking_forward || "—",
     ];
     return {
       id: r.id,

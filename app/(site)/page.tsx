@@ -412,8 +412,8 @@ export default function Home() {
               Charter schools rise because communities show up.
             </h3>
             <p className="mt-3 text-midnight-75 max-w-2xl">
-              Add your name to the Interest List or share what matters most to your family. Every voice
-              helps us build Zenith with Maryvale and get ready for opening day.
+              Add your name to the Interest List. Every family helps us build Zenith with Maryvale and
+              get ready for opening day.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
@@ -422,12 +422,6 @@ export default function Home() {
               className="inline-flex items-center justify-center rounded-full bg-midnight px-6 py-3 text-sm md:text-base font-semibold text-white hover:bg-midnight-75 transition-colors"
             >
               Join the Interest List
-            </Link>
-            <Link
-              href="/get-involved#survey"
-              className="inline-flex items-center justify-center rounded-full border border-midnight px-6 py-3 text-sm md:text-base font-semibold text-midnight hover:bg-midnight hover:text-white transition-colors"
-            >
-              Take the Survey
             </Link>
           </div>
         </div>

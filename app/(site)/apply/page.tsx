@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { ExternalLink, ShieldCheck } from "lucide-react";
 import { Section } from "@/components/Section";
 import {
   APPLICATION_URL,
-  COGNITO_EMBED_SRC,
   COGNITO_PUBLIC_URL,
-  COGNITO_SCRIPT_SRC,
   INTEREST_LIST_HREF,
 } from "@/lib/enrollment";
+import { CognitoForm } from "@/components/CognitoForm";
 
 // Applications are open only while NEXT_PUBLIC_APPLICATION_URL is set. With it
 // unset, this page says applications are not open yet and sends families to
@@ -84,13 +82,7 @@ export default function ApplyPage() {
             </a>
           </p>
           <div className="overflow-hidden rounded-2xl border border-ion bg-white">
-            <iframe
-              src={COGNITO_EMBED_SRC}
-              title="Zenith College and Career Prep application form"
-              allow="payment"
-              style={{ border: 0, width: "100%" }}
-              height={2236}
-            />
+            <CognitoForm title="Zenith College and Career Prep application form" />
           </div>
           <noscript>
             <p className="mt-4 text-midnight">
@@ -151,8 +143,6 @@ export default function ApplyPage() {
         </aside>
       </Section>
 
-      {/* Cognito's own script, which resizes the frame to fit the form. */}
-      <Script src={COGNITO_SCRIPT_SRC} strategy="afterInteractive" />
     </>
   );
 }
