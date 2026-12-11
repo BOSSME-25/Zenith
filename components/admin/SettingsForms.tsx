@@ -278,7 +278,7 @@ const SUGGESTED = {
     secondaryUrl: "",
   },
   open: {
-    eyebrow: "ENROLLING FOR 2027-28",
+    eyebrow: "NOW ACCEPTING APPLICATIONS",
     headline: "Join our founding class",
     body: "Zenith College and Career Prep opens in August 2027 for ninth graders in Maryvale. Early college courses, STEAM career paths, and a small school where every student is known.",
     ctaLabel: "Apply Now",

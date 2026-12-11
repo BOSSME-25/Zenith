@@ -20,7 +20,7 @@ export const metadata: Metadata = APPLICATIONS_OPEN
   ? {
       title: "Apply",
       description:
-        "Apply to Zenith College and Career Prep. Zenith is approved by the Arizona State Board for Charter Schools and enrolling 9th graders for August 2027.",
+        "Apply to Zenith College and Career Prep. Zenith is approved by the Arizona State Board for Charter Schools and opening with its first class of 9th graders in August 2027.",
       alternates: { canonical: "/apply" },
     }
   : {
@@ -64,7 +64,7 @@ export default function ApplyPage() {
         titleAs="h1"
         eyebrow="Apply"
         title="Apply to Zenith."
-        description="Zenith College and Career Prep is approved by the Arizona State Board for Charter Schools and enrolling 9th graders for August 2027. Complete the application below."
+        description="Zenith College and Career Prep is approved by the Arizona State Board for Charter Schools and opening with its first class of 9th graders in August 2027. Complete the application below."
         bg="white"
         className="pb-8 md:pb-10"
       />

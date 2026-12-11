@@ -56,7 +56,7 @@ export function Footer() {
             <Logo variant="full-light" width={220} height={64} className="h-14 w-auto" />
             <p className="mt-5 text-sm leading-relaxed text-white/75 max-w-xs">
               An early college STEAM high school designed with the Maryvale community of Phoenix.
-              Approved by the Arizona State Board for Charter Schools. Enrolling 9th graders for August 2027.
+              Approved by the Arizona State Board for Charter Schools. Opening with our first class of 9th graders in August 2027.
             </p>
           </div>
           <div>

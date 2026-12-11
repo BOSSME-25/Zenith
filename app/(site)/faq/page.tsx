@@ -40,8 +40,8 @@ const FAQS: Faq[] = [
   {
     q: "How do I enroll my child?",
     a: APPLICATION_URL
-      ? "Zenith is enrolling 9th graders for August 2027. Apply online using the Apply Now button on the home page or the Get Involved page. If you are not ready yet, join the Interest List and we will keep you posted."
-      : "Zenith is enrolling 9th graders for August 2027. Details on how to enroll are coming soon. Join the Interest List now and you will be the first to hear.",
+      ? "Zenith is opening with its first class of 9th graders in August 2027. Apply online using the Apply Now button on the home page or the Get Involved page. If you are not ready yet, join the Interest List and we will keep you posted."
+      : "Zenith is opening with its first class of 9th graders in August 2027. Details on how to enroll are coming soon. Join the Interest List now and you will be the first to hear.",
   },
   {
     q: "How can I support Zenith?",

@@ -20,8 +20,8 @@ export function ApprovalBanner() {
           <PartyPopper size={26} aria-hidden className="mt-0.5 flex-none md:mt-0" />
           <span className="text-base md:text-lg leading-snug">
             <strong className="font-bold">We&apos;re approved!</strong> The Arizona State Board for
-            Charter Schools has approved Zenith College and Career Prep. We&apos;re enrolling 9th
-            graders for August 2027.
+            Charter Schools has approved Zenith College and Career Prep. We&apos;re opening with our
+            first class of 9th graders in August 2027.
           </span>
         </p>
         <div className="flex flex-none flex-col items-center gap-1">

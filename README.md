@@ -1,6 +1,6 @@
 # Zenith College and Career Prep — Website
 
-A Next.js 15 (App Router) marketing + admin site for **Zenith College and Career Prep**, an early-college STEAM high school being designed with the Maryvale community of Phoenix, approved by the Arizona State Board for Charter Schools and enrolling ninth graders for August 2027.
+A Next.js 15 (App Router) marketing + admin site for **Zenith College and Career Prep**, an early-college STEAM high school being designed with the Maryvale community of Phoenix, approved by the Arizona State Board for Charter Schools and opening with its first class of ninth graders in August 2027.
 
 ## Stack
 
