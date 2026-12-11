@@ -126,10 +126,6 @@ export default function PrivacyPage() {
                 optional phone, your interests, and a short description.
               </li>
               <li>
-                <strong className="font-semibold">Community survey:</strong> your answers about career
-                pathways and what matters to your family. Your name and email are optional.
-              </li>
-              <li>
                 <strong className="font-semibold">Contact and newsletter:</strong> your name, email, and your
                 message or subscription.
               </li>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { APPLICATION_URL } from "@/lib/enrollment";
 import { ApplyLink } from "@/components/ApplyLink";
-import { Users, ClipboardList, Heart, Handshake } from "lucide-react";
+import { Users, Heart, Handshake } from "lucide-react";
 import { Section } from "@/components/Section";
 import { Reveal } from "@/components/Reveal";
 import { FamilyForm } from "@/components/forms/FamilyForm";
@@ -11,7 +11,7 @@ import { PartnerForm } from "@/components/forms/PartnerForm";
 export const metadata = {
   title: "Get Involved",
   description:
-    "Join the interest list, take the community survey, volunteer, or partner with Zenith College and Career Prep as we design Maryvale's early college STEAM high school.",
+    "Join the interest list, volunteer, or partner with Zenith College and Career Prep as we design Maryvale's early college STEAM high school.",
 };
 
 const AUDIENCES = [
@@ -22,12 +22,6 @@ const AUDIENCES = [
     line: APPLICATION_URL
       ? "Apply now, or join the interest list to stay in the loop."
       : "Join the interest list and be first to hear how to enroll.",
-  },
-  {
-    href: "#survey",
-    icon: ClipboardList,
-    label: "Community Survey",
-    line: "Shape the school by sharing what matters most to your family.",
   },
   {
     href: "#community",
@@ -108,44 +102,7 @@ export default function GetInvolvedPage() {
       </Section>
 
       <Section bg="white">
-        <div id="survey" className="max-w-4xl mx-auto rounded-2xl bg-ion-soft border border-ion p-6 md:p-10">
-          <p className="eyebrow text-eventide">Community Survey</p>
-          <h2 className="mt-3 text-2xl md:text-3xl font-semibold text-midnight">
-            Tell us what matters most.
-          </h2>
-          <p className="mt-3 text-midnight-75">
-            Your answers shape Zenith&apos;s model as we get ready to open.
-            Available in English and Spanish.
-          </p>
-          <div className="mt-8 rounded-xl overflow-hidden bg-white border border-ion">
-            <iframe
-              src="https://docs.google.com/forms/d/e/1FAIpQLSdMyr3TYkWq47QffUuYgRcwauK_tBTkQLJ-jbzYBQiza7T6EA/viewform?embedded=true"
-              title="Zenith Community Survey"
-              width="100%"
-              height="1400"
-              loading="lazy"
-              className="block w-full"
-            >
-              Loading…
-            </iframe>
-          </div>
-          <p className="mt-4 text-sm text-midnight-75">
-            Having trouble?{" "}
-            <a
-              href="https://forms.gle/K8x9DnACTqf9NTc86"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-aurora-blue underline hover:no-underline"
-            >
-              Open the survey in a new tab
-            </a>
-            .
-          </p>
-        </div>
-      </Section>
-
-      <Section bg="ion-soft">
-        <div id="community" className="max-w-3xl mx-auto rounded-2xl bg-white border border-ion p-8 md:p-10">
+        <div id="community" className="max-w-3xl mx-auto rounded-2xl bg-ion-soft border border-ion p-8 md:p-10">
           <p className="eyebrow text-eventide">Community Supporter</p>
           <h2 className="mt-3 text-2xl md:text-3xl font-semibold text-midnight">
             Stand with Zenith.
@@ -159,8 +116,8 @@ export default function GetInvolvedPage() {
         </div>
       </Section>
 
-      <Section bg="white">
-        <div id="partner" className="max-w-3xl mx-auto rounded-2xl bg-ion-soft border border-ion p-8 md:p-10">
+      <Section bg="ion-soft">
+        <div id="partner" className="max-w-3xl mx-auto rounded-2xl bg-white border border-ion p-8 md:p-10">
           <p className="eyebrow text-eventide">Partner Inquiry</p>
           <h2 className="mt-3 text-2xl md:text-3xl font-semibold text-midnight">
             Partner with Zenith.
