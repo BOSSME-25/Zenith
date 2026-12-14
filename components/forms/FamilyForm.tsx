@@ -6,11 +6,18 @@ import { FieldError, FormStatus, inputClass, labelClass } from "./FormStatus";
 import { SubmitButton } from "./SubmitButton";
 import { useKeptFormAction } from "@/lib/use-kept-form";
 import { BotFields } from "./BotFields";
+import { useEffect } from "react";
+import { trackPixelEvent } from "@/lib/pixel";
 import { LANGUAGE_OPTIONS, LOOKING_FORWARD_OPTIONS } from "@/lib/validators";
 
 export function FamilyForm() {
   const { state, pending, onSubmit } = useKeptFormAction(submitFamilyForm, idleState);
   const fe = state.status === "error" ? state.fieldErrors || {} : {};
+
+  // Count a saved signup for the ads, with none of what the family typed.
+  useEffect(() => {
+    if (state.status === "success") trackPixelEvent("Lead");
+  }, [state.status]);
 
   if (state.status === "success") {
     return (
