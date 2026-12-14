@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Section } from "@/components/Section";
-import { PixelEventOnView } from "@/components/MetaPixel";
+import { ApplicationConversion } from "@/components/ApplicationConversion";
 import { PUBLIC_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -14,12 +14,14 @@ export const metadata: Metadata = {
  * Where Cognito sends applicants after they submit (set in the form's
  * confirmation settings: redirect to https://www.zenithccprep.org/apply/thank-you).
  * Its only job beyond thanking the family is to count a completed application
- * for the ads. It is not linked from the site and is kept out of search.
+ * for the ads, which happens only for a visit that came from the application
+ * (see ApplicationConversion). It is not linked from the site, is left out of
+ * the sitemap, and is kept out of search results.
  */
 export default function ApplicationReceivedPage() {
   return (
     <>
-      <PixelEventOnView event="SubmitApplication" />
+      <ApplicationConversion />
       <Section
         titleAs="h1"
         eyebrow="Application received"

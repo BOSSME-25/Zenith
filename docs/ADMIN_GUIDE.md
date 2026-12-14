@@ -409,7 +409,7 @@ When on, it counts four things, and sends **none** of what families type into an
 | PageView | Any page of the public site (never the admin) |
 | ViewContent | Someone opens the application page |
 | Lead | Someone joins the interest list |
-| SubmitApplication | Someone reaches the thank-you page after applying |
+| SubmitApplication | Someone reaches the thank-you page straight from the application. Typing the address, a bookmark, a link from elsewhere, a reload or the Back button does not count |
 
 The pixel's automatic configuration is switched off in the site's code. **Automatic advanced matching must stay off in Meta Events Manager**: the application form sits on our own page, so that setting would let Meta read what families type. The privacy page describes the pixel; change it before changing what the pixel collects.
 
