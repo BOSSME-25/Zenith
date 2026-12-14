@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-const UPDATED = "November 12, 2026";
+const UPDATED = "December 14, 2026";
 
 const linkClass =
   "font-semibold text-eventide underline underline-offset-2 hover:text-midnight";
@@ -62,8 +62,12 @@ export default function PrivacyPage() {
           <Block id="summary" title="The short version">
             <ul className={list}>
               <li>We collect only what you choose to send us through our forms.</li>
-              <li>We use it to run enrollment, answer you, and keep you informed about the school.</li>
-              <li>We do not sell your information, and we do not run advertising or tracking cookies on this site.</li>
+              <li>We use it to process applications, answer you, and keep you informed about the school.</li>
+              <li>We do not sell your information.</li>
+              <li>
+                We use the Meta Pixel to measure our advertising. It is set up to leave out what you type
+                into our forms.
+              </li>
               <li>You can ask us what we have, to correct it, or to delete it.</li>
             </ul>
           </Block>
@@ -80,7 +84,7 @@ export default function PrivacyPage() {
                 <p>
                   Each application is also copied, through an automation service (Zapier), to a spreadsheet
                   that only Zenith and its marketing partner can open. The school is notified when a new
-                  application arrives. We use what you share to process enrollment at Zenith College and
+                  application arrives. We use what you share to process your application to Zenith College and
                   Career Prep. A parent or guardian should complete the application for the student. Please
                   share only what the form asks for.
                 </p>
@@ -95,17 +99,46 @@ export default function PrivacyPage() {
             )}
           </Block>
 
-          <Block id="ads" title="Ads and lead forms">
+          <Block id="analytics" title="Website analytics and advertising">
             <p>
-              Zenith advertises on Meta (Facebook and Instagram). Some ads take you to this website.
-              Others open a short form inside Meta that asks for your name, contact information and
+              Zenith College and Career Prep uses the Meta Pixel and related technologies to evaluate the
+              effectiveness of our advertising, community outreach and student recruitment efforts on
+              Facebook and Instagram. These technologies help us understand how visitors interact with our
+              website and measure the effectiveness of our campaigns.
+            </p>
+            <p>
+              Information collected may include IP addresses, browser and device information, pages
+              visited, referral sources and website interactions through cookies and similar technologies.
+              This information may be shared with Meta for advertising measurement and optimization
+              purposes.
+            </p>
+            <p>
+              Zenith does not sell personal information. We configure our advertising tools to exclude
+              information entered into student applications and family interest forms, including names,
+              email addresses, telephone numbers and individual form responses. Automatic advanced matching
+              is disabled.
+            </p>
+            <p>
+              Visitors may manage cookies through their browser settings and learn more about Meta&apos;s data
+              practices and advertising preferences by reviewing{" "}
+              <a
+                href="https://www.facebook.com/privacy/policy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClass}
+              >
+                Meta&apos;s Privacy Policy
+              </a>
+              .
+            </p>
+          </Block>
+
+          <Block id="ads" title="Meta lead forms">
+            <p>
+              Some of our ads open a short form inside Meta that asks for your name, contact information and
               ZIP code, and confirms the student is entering 9th grade. What you enter in a Meta form is
               collected by Meta, handled under Meta&apos;s own privacy policy, and sent to a spreadsheet that
               only Zenith and its marketing partner can open.
-            </p>
-            <p>
-              This website does not currently use advertising pixels or trackers. If that changes, we will
-              update this page first.
             </p>
           </Block>
 
@@ -146,12 +179,15 @@ export default function PrivacyPage() {
 
           <Block id="use" title="How we use it">
             <ul className={list}>
-              <li>To process enrollment and answer questions about the school.</li>
+              <li>To process applications and answer questions about the school.</li>
               <li>To send the updates, newsletter or meeting notices you asked for.</li>
               <li>To plan the school with the community, for example which career pathways families want.</li>
               <li>To keep the website safe from spam and abuse.</li>
             </ul>
-            <p>We do not sell your information or use it for advertising.</p>
+            <p>
+              We do not sell your information. What you type into our forms is not sent to Meta or used for
+              advertising.
+            </p>
           </Block>
 
           <Block id="who" title="Who sees it">
@@ -166,8 +202,8 @@ export default function PrivacyPage() {
                 service for notifications and replies. They handle information only to provide those services.
               </li>
               <li>
-                <strong className="font-semibold">Cognito Forms and Meta</strong> for the application and for
-                ad lead forms, as described above.
+                <strong className="font-semibold">Cognito Forms and Meta</strong> for the application, for
+                ad lead forms, and, for Meta, the website measurement described above.
               </li>
               <li>
                 <strong className="font-semibold">Zenith&apos;s marketing partner</strong>, which runs the ads and
@@ -184,9 +220,13 @@ export default function PrivacyPage() {
 
           <Block id="cookies" title="Cookies, tracking and bot protection">
             <ul className={list}>
-              <li>This site does not use advertising or analytics cookies or trackers.</li>
               <li>
-                If we open the enrollment pop-up and you close it, your browser remembers that for a few days
+                This site uses the Meta Pixel, which sets cookies to measure our advertising, as described in
+                &ldquo;Website analytics and advertising&rdquo; above. You can block or clear these cookies in
+                your browser settings.
+              </li>
+              <li>
+                If we show the pop-up and you close it, your browser remembers that for a few days
                 so it does not keep reappearing. That choice stays in your browser and is not sent to us.
               </li>
               <li>
@@ -201,8 +241,8 @@ export default function PrivacyPage() {
                 Instagram link or watch media hosted elsewhere, that service&apos;s own policies apply.
               </li>
               <li>
-                If we advertise elsewhere, the advertising platforms have their own policies. Clicking an ad
-                brings you to this site, but nothing on this site passes your details to them.
+                Advertising platforms have their own policies. Nothing you type into our forms is passed to
+                them.
               </li>
             </ul>
           </Block>

@@ -4,6 +4,7 @@ import { OpeningBadge } from "@/components/OpeningBadge";
 import { InterestListCta } from "@/components/InterestListCta";
 import { EnrollmentPopup } from "@/components/EnrollmentPopup";
 import { JsonLd } from "@/components/JsonLd";
+import { MetaPixel } from "@/components/MetaPixel";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const ORGANIZATION_SCHEMA = {
@@ -43,6 +44,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
       <Footer />
       <InterestListCta />
       <EnrollmentPopup />
+      <MetaPixel />
     </div>
   );
 }

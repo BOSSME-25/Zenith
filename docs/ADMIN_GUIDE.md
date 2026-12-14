@@ -396,6 +396,23 @@ The page **zenithccprep.org/apply** shows the online application, which is a **C
 
 **Applications do not appear in this admin.** They are collected and stored in Cognito Forms, and the Families list under the sidebar only holds the interest list. Dr. Samant's notification when someone applies is set up by Mariposa through Zapier. If the form itself needs to change (questions, wording, what happens after submitting), that is done in Cognito, not on this site.
 
+**After submitting**, Cognito should send applicants to **zenithccprep.org/apply/thank-you** (set in the form's confirmation settings in Cognito). That page thanks the family and is how the ads count a completed application. It is not linked anywhere on the site and is kept out of search results.
+
+### The Meta Pixel (ad measurement)
+
+The site can run the Meta Pixel so Mariposa can see which ads lead to visits, applications and interest list signups. It is **off** until the developer sets `NEXT_PUBLIC_META_PIXEL_ID` in Vercel (type Config, Production) to the pixel's ID and redeploys without the build cache. Removing it and redeploying turns it off.
+
+When on, it counts four things, and sends **none** of what families type into any form:
+
+| Event | When |
+|---|---|
+| PageView | Any page of the public site (never the admin) |
+| ViewContent | Someone opens the application page |
+| Lead | Someone joins the interest list |
+| SubmitApplication | Someone reaches the thank-you page after applying |
+
+The pixel's automatic configuration is switched off in the site's code. **Automatic advanced matching must stay off in Meta Events Manager**: the application form sits on our own page, so that setting would let Meta read what families type. The privacy page describes the pixel; change it before changing what the pixel collects.
+
 ---
 
 ## 13. What you can do yourself, and what to send to BOSS ME Technology

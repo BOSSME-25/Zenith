@@ -8,6 +8,7 @@ import {
   INTEREST_LIST_HREF,
 } from "@/lib/enrollment";
 import { CognitoForm } from "@/components/CognitoForm";
+import { PixelEventOnView } from "@/components/MetaPixel";
 
 // Applications are open only while NEXT_PUBLIC_APPLICATION_URL is set. With it
 // unset, this page says applications are not open yet and sends families to
@@ -58,6 +59,7 @@ export default function ApplyPage() {
 
   return (
     <>
+      <PixelEventOnView event="ViewContent" contentName="Application page" />
       <Section
         titleAs="h1"
         eyebrow="Apply"
@@ -116,7 +118,7 @@ export default function ApplyPage() {
               It is not stored in the Zenith website&apos;s own database.
             </li>
             <li>
-              We use what you share to process enrollment at Zenith College and Career Prep.
+              We use what you share to process your application to Zenith College and Career Prep.
             </li>
             <li>Share only what the form asks for.</li>
             <li>
