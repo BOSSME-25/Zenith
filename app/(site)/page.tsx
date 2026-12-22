@@ -34,7 +34,7 @@ const OUTCOMES = [
   {
     icon: Briefcase,
     title: "Real-World Experience",
-    line: "Internships, mentorship, and community partnerships.",
+    line: "Internships, mentorship, and industry-recognized credentials in high-demand career fields.",
   },
   {
     icon: TrendingUp,
@@ -228,7 +228,7 @@ export default function Home() {
       <Section
         eyebrow="Why Zenith"
         title="A high school built so every scholar can thrive."
-        description="Zenith is being designed with Maryvale, for Maryvale — through student surveys, focus groups, and community conversations with families and local leaders."
+        description="Zenith is being designed with Maryvale, for Maryvale, through student surveys, focus groups, and community conversations with families and local leaders."
         bg="white"
       >
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -306,9 +306,9 @@ export default function Home() {
           <StatCounter
             variant="light"
             stats={[
-              { value: 200, suffix: "+", label: "Community surveys completed" },
+              { value: 300, suffix: "+", label: "Community surveys completed" },
               { value: 100, suffix: "+", label: "One-on-one family conversations" },
-              { value: 10, suffix: "+", label: "Community organizations engaged" },
+              { value: 15, suffix: "", label: "Community organizations engaged" },
             ]}
           />
         </div>
@@ -367,7 +367,7 @@ export default function Home() {
             It is an access gap.
           </p>
           <p className="mt-6 text-sm md:text-base font-medium tracking-wide text-aurora">
-            &mdash; Shaped by 200+ conversations with Maryvale families
+            Shaped by 200+ conversations with Maryvale families
           </p>
         </Reveal>
         <div className="mt-14 grid gap-8 md:grid-cols-2">
@@ -375,14 +375,14 @@ export default function Home() {
             <p className="eyebrow text-ion">Mission</p>
             <p className="mt-4 text-lg leading-relaxed text-white/90">
               Zenith prepares students to excel through early college pathways, STEAM learning, and
-              real-world career experiences &mdash; graduating with college credit, credentials, and
-              the skills to thrive.
+              real-world career experiences, ensuring they graduate with college credit, industry
+              credentials, and the skills to thrive.
             </p>
           </div>
           <div className="rounded-2xl bg-midnight-75/30 border border-ion/20 p-8">
             <p className="eyebrow text-ion">Vision</p>
             <p className="mt-4 text-lg leading-relaxed text-white/90">
-              Graduates who are skilled, ethical, and community-minded leaders &mdash; ready for
+              Graduates who are skilled, ethical, and community-minded leaders, ready for
               college, career, and Arizona&apos;s future.
             </p>
           </div>

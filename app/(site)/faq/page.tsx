@@ -53,7 +53,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "What does STEAM mean?",
-    a: "Science, Technology, Engineering, Arts, and Mathematics — integrating the arts into STEM develops creative problem-solvers.",
+    a: "Science, Technology, Engineering, Arts, and Mathematics. Integrating the arts into STEM develops creative problem-solvers.",
   },
   {
     q: "What makes Zenith different?",
@@ -87,11 +87,11 @@ const FAQS: Faq[] = [
   },
   {
     q: "Will Zenith have extracurriculars and athletics?",
-    a: "Yes — clubs, leadership activities, affinity groups, and future athletics programming.",
+    a: "Yes. Clubs, leadership activities, affinity groups, and future athletics programming.",
   },
   {
     q: "How large will Zenith be?",
-    a: "No more than 100 students per grade — intentionally small so every student is known by name.",
+    a: "No more than 100 students per grade, intentionally small so every student is known by name.",
   },
 ];
 

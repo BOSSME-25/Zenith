@@ -16,7 +16,7 @@ export default function OurStoryPage() {
       <Section titleAs="h1"
         eyebrow="Our Story"
         title="A high school designed with Maryvale, for Maryvale."
-        description="Zenith College and Career Prep is being built with the community it will serve — through student surveys, focus groups, and conversations with families and local leaders. The Arizona State Board for Charter Schools has approved Zenith, and we open in August 2027."
+        description="Zenith College and Career Prep is being built with the community it will serve, through student surveys, focus groups, and conversations with families and local leaders. The Arizona State Board for Charter Schools has approved Zenith, and we open in August 2027."
         bg="white"
       >
         <Reveal className="max-w-3xl">
@@ -62,7 +62,7 @@ export default function OurStoryPage() {
             growing economy.
           </p>
           <p className="text-base md:text-lg leading-relaxed text-midnight">
-            Zenith is being designed to meet that bar — through dual enrollment, STEAM pathways,
+            Zenith is being designed to meet that bar through dual enrollment, STEAM pathways,
             real-world internships, mentorship, and the financial literacy and life skills that turn
             a diploma into long-term opportunity.
           </p>
@@ -90,16 +90,16 @@ export default function OurStoryPage() {
             It is an access gap.
           </p>
           <p className="mt-6 text-sm md:text-base font-medium tracking-wide text-aurora">
-            &mdash; Shaped by 200+ conversations with Maryvale families
+            Shaped by 200+ conversations with Maryvale families
           </p>
         </Reveal>
         <div className="mt-12 rounded-3xl bg-midnight-75/30 border border-ion/20 p-8 md:p-10">
           <StatCounter
             variant="dark"
             stats={[
-              { value: 200, suffix: "+", label: "Community surveys completed" },
+              { value: 300, suffix: "+", label: "Community surveys completed" },
               { value: 100, suffix: "+", label: "One-on-one family conversations" },
-              { value: 6, suffix: "+", label: "Community organizations engaged" },
+              { value: 15, suffix: "", label: "Community organizations engaged" },
             ]}
           />
         </div>
@@ -144,7 +144,7 @@ export default function OurStoryPage() {
             {
               n: "02",
               t: "Design",
-              b: "Pathways, schedule, and partnerships shaped by what we hear — anchored by college credit, STEAM, and real-world experience.",
+              b: "Pathways, schedule, and partnerships shaped by what we hear, anchored by college credit, STEAM, and real-world experience.",
             },
             {
               n: "03",
@@ -169,8 +169,8 @@ export default function OurStoryPage() {
               Add your voice to the design.
             </h3>
             <p className="mt-3 text-white/85">
-              Take the community survey, join the interest list, or reach out about partnering with
-              us. Every voice strengthens our charter application and the school we build.
+              Apply, join the interest list, or reach out about partnering with us. Every voice
+              helps shape the school we build.
             </p>
           </div>
           <Link

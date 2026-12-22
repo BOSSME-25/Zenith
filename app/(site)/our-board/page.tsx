@@ -5,7 +5,7 @@ import { BoardMemberCard, type BoardMember } from "@/components/BoardMemberCard"
 export const metadata = {
   title: "Our Board",
   description:
-    "Meet the founder and founding board of Zenith College and Career Prep — leaders in education, community, and industry guiding the school's design.",
+    "Meet the founder and founding board of Zenith College and Career Prep, leaders in education, community, and industry guiding the school's design.",
 };
 
 const FOUNDER = {
@@ -191,19 +191,19 @@ export default function OurBoardPage() {
                 quote:
                   "I joined Zenith because I know what it means to need a school that believes in you. Strong governance is how we protect that promise for every student who walks through these doors.",
               },
-              { name: "George Saad, Esq.", role: "Board Member", quote: "Placeholder — George's blurb coming soon." },
-              { name: "Michael Finch", role: "Board Member", quote: "Placeholder — Michael's blurb coming soon." },
-              { name: "Jade Nangah", role: "Board Member", quote: "Placeholder — Jade's blurb coming soon." },
+              { name: "George Saad, Esq.", role: "Board Member", quote: "Placeholder: George's blurb coming soon." },
+              { name: "Michael Finch", role: "Board Member", quote: "Placeholder: Michael's blurb coming soon." },
+              { name: "Jade Nangah", role: "Board Member", quote: "Placeholder: Jade's blurb coming soon." },
               {
                 name: "Lynn Palacios",
                 role: "Board Member",
                 quote:
-                  "After more than three decades in secondary and postsecondary education across the Valley, I’ve seen firsthand the impact thoughtful, student-centered design can have on learning. The opportunity to help build a school from the ground up—especially as a founding board member—is both rare and deeply meaningful. It’s an honor to join a team committed to doing this work well, and to collaborate with Dr. Jay Samant, whose vision for Zenith closely aligns with my own beliefs about what education can and should be.\n\nThroughout my career, much of it having been spent in one of Phoenix’s large urban school systems, one lesson has stayed with me: students thrive when they have access to meaningful choices in their education. Too often, even with the best intentions, systems are designed around adult needs rather than student experiences. What excites me most about Zenith is its commitment to reversing that pattern—placing students at the center and building from there. Dr. Samant’s deep investment in the Maryvale community, his commitment to listening, and his focus on designing a school grounded in both community voice and educational best practices make this work especially powerful. Zenith has the potential to expand opportunity in a way that is both responsive and transformative for its students.",
+                  "After more than three decades in secondary and postsecondary education across the Valley, I’ve seen firsthand the impact thoughtful, student-centered design can have on learning. The opportunity to help build a school from the ground up, especially as a founding board member, is both rare and deeply meaningful. It’s an honor to join a team committed to doing this work well, and to collaborate with Dr. Jay Samant, whose vision for Zenith closely aligns with my own beliefs about what education can and should be.\n\nThroughout my career, much of it having been spent in one of Phoenix’s large urban school systems, one lesson has stayed with me: students thrive when they have access to meaningful choices in their education. Too often, even with the best intentions, systems are designed around adult needs rather than student experiences. What excites me most about Zenith is its commitment to reversing that pattern, placing students at the center and building from there. Dr. Samant’s deep investment in the Maryvale community, his commitment to listening, and his focus on designing a school grounded in both community voice and educational best practices make this work especially powerful. Zenith has the potential to expand opportunity in a way that is both responsive and transformative for its students.",
               },
-              { name: "Dr. Tom Nevill", role: "Board Member", quote: "Placeholder — Tom's blurb coming soon." },
-              { name: "Luis Cordova", role: "Board Member", quote: "Placeholder — Luis's blurb coming soon." },
-              { name: "Veronica Sas", role: "Board Member", quote: "Placeholder — Veronica's blurb coming soon." },
-              { name: "Emily Belt", role: "Board Member", quote: "Placeholder — Emily's blurb coming soon." },
+              { name: "Dr. Tom Nevill", role: "Board Member", quote: "Placeholder: Tom's blurb coming soon." },
+              { name: "Luis Cordova", role: "Board Member", quote: "Placeholder: Luis's blurb coming soon." },
+              { name: "Veronica Sas", role: "Board Member", quote: "Placeholder: Veronica's blurb coming soon." },
+              { name: "Emily Belt", role: "Board Member", quote: "Placeholder: Emily's blurb coming soon." },
             ].map((q) => (
               <figure
                 key={q.name}
