@@ -122,6 +122,25 @@ export async function ensureFamilyColumns(): Promise<void> {
   for (const stmt of FAMILY_COLUMN_MIGRATIONS) await p.query(stmt);
 }
 
+/** Community events (lib/events.ts). Also created on first use. */
+export const EVENTS_TABLE_SQL = `CREATE TABLE IF NOT EXISTS events (
+    id SERIAL PRIMARY KEY,
+    title TEXT NOT NULL,
+    slug TEXT UNIQUE NOT NULL,
+    starts_at TIMESTAMPTZ NOT NULL,
+    ends_at TIMESTAMPTZ,
+    location TEXT,
+    address TEXT,
+    description TEXT NOT NULL DEFAULT '',
+    link_url TEXT,
+    link_label TEXT,
+    published BOOLEAN NOT NULL DEFAULT TRUE,
+    created_by TEXT,
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+  )`;
+export const EVENTS_INDEX_SQL = `CREATE INDEX IF NOT EXISTS events_starts_idx ON events (starts_at)`;
+
 const CREATE_STATEMENTS = [
   `CREATE TABLE IF NOT EXISTS families (
     id SERIAL PRIMARY KEY,
@@ -365,6 +384,8 @@ const CREATE_STATEMENTS = [
     created_by TEXT,
     password_changed_at TIMESTAMPTZ
   )`,
+  EVENTS_TABLE_SQL,
+  EVENTS_INDEX_SQL,
   `CREATE INDEX IF NOT EXISTS meetings_starts_idx ON meetings (starts_at DESC)`,
   `CREATE INDEX IF NOT EXISTS meeting_documents_meeting_idx ON meeting_documents (meeting_id, kind)`,
   `CREATE INDEX IF NOT EXISTS meeting_audit_meeting_idx ON meeting_audit (meeting_id, at DESC)`,

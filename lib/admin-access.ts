@@ -16,6 +16,7 @@ export const SECTIONS = [
   "newsletter",
   "subscribers",
   "updates",
+  "events",
   "nominations",
   "comets",
   "feedback",

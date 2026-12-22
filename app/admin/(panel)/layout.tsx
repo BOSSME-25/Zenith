@@ -14,6 +14,7 @@ const NAV: Array<{ href: string; label: string; section: Section }> = [
   { href: "/admin/newsletter", label: "Newsletter", section: "newsletter" },
   { href: "/admin/subscribers", label: "Subscribers", section: "subscribers" },
   { href: "/admin/updates", label: "Updates", section: "updates" },
+  { href: "/admin/events", label: "Events", section: "events" },
   { href: "/admin/nominations", label: "Nominations", section: "nominations" },
   { href: "/admin/comets", label: "Comets", section: "comets" },
   { href: "/admin/meetings", label: "Meetings", section: "meetings" },

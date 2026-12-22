@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { safeSql } from "@/lib/db";
 import { SITE_URL } from "@/lib/site";
 import { APPLICATION_URL } from "@/lib/enrollment";
+import { listEventSlugs } from "@/lib/events";
 
 export const dynamic = "force-dynamic";
 
@@ -13,12 +14,13 @@ const STATIC_ROUTES: Array<{
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/our-story", changeFrequency: "monthly", priority: 0.8 },
   { path: "/school-model", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/our-board", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/our-leadership", changeFrequency: "monthly", priority: 0.6 },
   { path: "/get-involved", changeFrequency: "monthly", priority: 0.9 },
   { path: "/faq", changeFrequency: "monthly", priority: 0.7 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.5 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.3 },
   { path: "/updates", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/events", changeFrequency: "weekly", priority: 0.8 },
   { path: "/newsletter", changeFrequency: "monthly", priority: 0.7 },
   { path: "/alumni", changeFrequency: "weekly", priority: 0.7 },
   { path: "/alumni/nominate", changeFrequency: "yearly", priority: 0.5 },
@@ -73,6 +75,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   } catch {
     // If the database is unreachable, still serve the static routes.
+  }
+
+  // Upcoming events only. Past events drop out of the sitemap on their own.
+  for (const event of await listEventSlugs()) {
+    entries.push({
+      url: `${SITE_URL}/events/${event.slug}`,
+      lastModified: event.updated_at,
+      changeFrequency: "weekly",
+      priority: 0.6,
+    });
   }
 
   return entries;

@@ -52,7 +52,7 @@ Click any tile or any row to drill into the full list.
 
 ## 3. The admin sections
 
-The sidebar has up to fourteen sections. Which ones you see depends on your role (section 1).
+The sidebar has up to fifteen sections. Which ones you see depends on your role (section 1).
 
 | Section | What it is |
 |---|---|
@@ -64,6 +64,7 @@ The sidebar has up to fourteen sections. Which ones you see depends on your role
 | **Newsletter** | The Comet Trail issues: create, edit, publish, and archive (see section 6) |
 | **Subscribers** | People who signed up on the Newsletter page: an optional name and an email |
 | **Updates** | The news posts that appear on the public **/updates** page (see section 5) |
+| **Events** | The events calendar: info sessions, open houses, tours, and tabling that appear on the public **/events** page and the homepage (see section 5b) |
 | **Nominations** | Student and alumni nominations waiting for your review (see section 7) |
 | **Comets** | Recognition profiles built from approved nominations (see section 7) |
 | **Meetings** | Public board meetings: post a notice, attach the agenda, upload minutes, cancel or move a meeting (see section 12) |
@@ -143,6 +144,36 @@ You can add several images to one post. Just repeat the steps for each.
 - Board appointments or partnership announcements
 - Calls to action ("Survey now available in Spanish. Please share!")
 - Behind-the-scenes from school design work
+
+---
+
+## 5b. Events calendar
+
+**Events** in the sidebar is the school's public calendar: info sessions, open houses, school tours, community tabling, and anything else families can come to. Board meetings do not go here. They have their own legal notice rules and live under **Meetings** (section 12).
+
+### To post an event
+
+1. Click **Events** → **New event**.
+2. Fill in the **event name**, the **date**, and the **start time**. The end time is optional. All times are Arizona time.
+3. Add the **place** (for example, "Maryvale Community Center" or "Online") and, for in-person events, the **street address**. The address gets a Get directions link.
+4. Write a short **description**: who it is for, what to expect, languages spoken, whether food or childcare is provided. Leave a blank line between paragraphs.
+5. If families should sign up somewhere, paste the **RSVP link** and, if you like, change the **button text** (for example, "Register" or "Save my seat").
+6. Leave **Show on the website** ticked and click **Save event**. Untick it to save a draft that only the admin can see.
+
+### What happens next
+
+- The event appears on **/events** right away, and the next three upcoming events show on the homepage under **Upcoming Events**. When nothing is scheduled, the homepage section simply does not appear.
+- Each event gets its own page with the date, time, place, directions, your RSVP button, and an **Add to Google Calendar** button.
+- Once an event is over, it drops off the public pages on its own. It stays in the admin list, marked **Over**, so you can copy it later.
+- Search engines are told about each upcoming event, which can help it show up in Google results.
+
+### Repeating events
+
+For a monthly info session, click **Copy** on a past one. Everything is filled in except the date. Pick the new date, check the details, and save.
+
+### Editing or removing
+
+Click **Edit** to change anything, including the date. **Delete** removes the event for good. To take an event down without losing it, edit it and untick **Show on the website**.
 
 ---
 
@@ -244,10 +275,11 @@ These are the parts of zenithccprep.org that visitors see. Page wording, photos,
 - **Home**: the approval banner, the opening date (August 2027, founding 9th grade class), Dr. Samant's welcome video just below the main banner, what makes Zenith different, core values, community, partners
 - **Our Story**: mission, vision, why now, community engagement, and the welcome video
 - **School Model**: academics, AP courses and dual enrollment, advisory, the Elevate block, career pathways, financial literacy
-- **Our Board**: founder bio and board members with expandable bios
+- **Our Leadership**: the founding leadership team (Dr. Samant and Dr. Barlow) and the governing board, with expandable bios. The old address, /our-board, forwards here
 - **FAQ**: answers to the questions families ask most often
 - **Get Involved**: audience cards (Families, Community, Partners), the survey, and the sign-up forms
 - **Updates**: the posts you create (section 5)
+- **Events**: upcoming events you post (section 5b), each with its own page, directions, and an Add to Google Calendar button. The next three also show on the homepage
 - **Newsletter**: the latest Comet Trail issue and archive (section 6). It shows a "coming soon" page with a signup box until the first issue is published
 - **Comets**: the recognition page and nomination form (section 7)
 - **Contact**: reaches the Contacts list in the admin
@@ -278,6 +310,8 @@ When someone submits a form, the site is designed to send two emails: a **confir
 | See how many families have signed up | Dashboard (or click **Families**) |
 | Email everyone who joined the interest list | **Families** → Export CSV → mail merge from the spreadsheet |
 | Post an announcement | **Updates** → New update → **Publish update** |
+| Put an info session or open house on the site | **Events** → New event → **Save event** |
+| Repeat an event on a new date | **Events** → **Copy** on the old one → pick the new date → **Save event** |
 | Put a newsletter issue on the site | **Newsletter** → New issue → tick **Published** → **Save issue** |
 | See which issue is leading the public page | **Newsletter** list: the row marked **Showing as latest** |
 | Download newsletter subscribers | **Subscribers** → Export CSV |

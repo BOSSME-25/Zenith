@@ -3,9 +3,9 @@ import { Section } from "@/components/Section";
 import { BoardMemberCard, type BoardMember } from "@/components/BoardMemberCard";
 
 export const metadata = {
-  title: "Our Board",
+  title: "Our Leadership",
   description:
-    "Meet the founder and founding board of Zenith College and Career Prep, leaders in education, community, and industry guiding the school's design.",
+    "Meet the founding leadership team and governing board of Zenith College and Career Prep, leaders in education, community, and industry building the school.",
 };
 
 const FOUNDER = {
@@ -23,18 +23,25 @@ const FOUNDER = {
   ],
 };
 
+/**
+ * Robert's bio is drawn from his board bio until he sends one written for this
+ * role.
+ */
+const HEAD_OF_OPERATIONS = {
+  name: "Dr. Robert Barlow",
+  role: "Founding Head of Operations",
+  photo: "/board/robert-barlow.jpg",
+  paragraphs: [
+    "Dr. Robert Barlow is Zenith's Founding Head of Operations. He is an education and people strategy leader whose career spans public charter education, workforce development, nonprofit governance, and military and government service.",
+    "He previously served as Director of Talent for the largest Title I K-8 public charter school network in Arizona, leading talent and people strategy for more than 800 employees serving over 10,000 students statewide. He also serves as Secretary of the Board of Directors at the George Washington Carver Museum and Cultural Center.",
+    "Dr. Barlow holds a doctorate in ethical leadership, with research focused on improving outcomes for individuals transitioning out of foster care, informed in part by his own lived experience.",
+  ],
+};
+
+/** The founding leadership team, shown with the same layout, in this order. */
+const LEADERS = [FOUNDER, HEAD_OF_OPERATIONS];
+
 const BOARD: BoardMember[] = [
-  {
-    name: "Robert Barlow, Ph.D.",
-    focus: "People Strategy and Governance",
-    photo: "/board/robert-barlow.jpg",
-    tags: ["Governance", "Talent Strategy", "Charter Education", "Ethical Leadership"],
-    paragraphs: [
-      "Robert Barlow is an education and people strategy leader whose career spans public charter education, workforce development, nonprofit governance, and military and government service. He previously served as Director of Talent for the largest Title I K-8 public charter school network in Arizona, leading talent and people strategy for more than 800 employees serving over 10,000 students statewide. He also serves as Secretary of the Board of Directors at the George Washington Carver Museum and Cultural Center.",
-      "Dr. Barlow holds a doctorate in ethical leadership, with research focused on improving outcomes for individuals transitioning out of foster care, informed in part by his own lived experience. That perspective shapes his approach to governance: accountable, grounded in mission, and centered on the students and families the board is meant to serve.",
-      "As a member of the Zenith founding team, Robert brings deep familiarity with governance readiness, organizational design, and high-accountability charter environments. He is committed to building a board that holds Zenith to its mission while ensuring students in Maryvale have access to consistent leadership, strong role models, and high-quality college and career pathways.",
-    ],
-  },
   {
     name: "George Saad, Esq.",
     focus: "Legal and Organizational Governance",
@@ -132,46 +139,40 @@ const BOARD: BoardMember[] = [
  */
 const SHOW_WHY_I_JOINED = false;
 
-export default function OurBoardPage() {
+export default function OurLeadershipPage() {
   return (
     <>
       <Section titleAs="h1"
-        eyebrow="Our Board"
-        title="A founding board built for the work ahead."
-        description="Nine community-rooted leaders bringing operational, legal, financial, instructional, and partnership expertise to Zenith&apos;s charter application and launch."
+        eyebrow="Our Leadership"
+        title="The people building Zenith."
+        description="Zenith&apos;s founding leadership team is doing the work of opening the school. Its governing board holds Zenith to its mission and to the public trust that comes with its charter."
         bg="white"
-      >
-        <div className="mt-10 overflow-hidden rounded-3xl border border-ion bg-ion-soft">
-          <Image
-            src="/board-group.jpeg"
-            alt="Zenith College and Career Prep founding board group photo"
-            width={1600}
-            height={1067}
-            priority
-            className="w-full h-auto object-cover"
-          />
-        </div>
-      </Section>
+      />
 
-      <Section eyebrow="Founder Spotlight" title={FOUNDER.name} bg="ion-soft">
-        <div className="grid gap-10 md:grid-cols-[260px_1fr] items-start">
-          <Image
-            src={FOUNDER.photo}
-            alt={`Portrait of ${FOUNDER.name}`}
-            width={800}
-            height={1000}
-            className="w-full max-w-[220px] mx-auto md:mx-0 rounded-full aspect-[4/5] object-cover bg-midnight"
-          />
-          <div>
-            <p className="text-lg md:text-xl font-semibold text-midnight">{FOUNDER.role}</p>
-            <div className="mt-4 space-y-4">
-              {FOUNDER.paragraphs.map((p, i) => (
-                <p key={i} className="text-base md:text-lg leading-relaxed text-midnight">
-                  {p}
-                </p>
-              ))}
-            </div>
-          </div>
+      <Section eyebrow="Founding Leadership Team" title="Leading the work of opening Zenith." bg="ion-soft">
+        <div className="space-y-16">
+          {LEADERS.map((leader) => (
+            <article key={leader.name} className="grid gap-10 md:grid-cols-[260px_1fr] items-start">
+              <Image
+                src={leader.photo}
+                alt={`Portrait of ${leader.name}`}
+                width={800}
+                height={1000}
+                className="w-full max-w-[220px] mx-auto md:mx-0 rounded-full aspect-[4/5] object-cover bg-midnight"
+              />
+              <div>
+                <h3 className="text-2xl md:text-3xl font-semibold text-midnight">{leader.name}</h3>
+                <p className="mt-1 text-lg md:text-xl font-semibold text-eventide">{leader.role}</p>
+                <div className="mt-4 space-y-4">
+                  {leader.paragraphs.map((p, i) => (
+                    <p key={i} className="text-base md:text-lg leading-relaxed text-midnight">
+                      {p}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </Section>
 
@@ -187,7 +188,7 @@ export default function OurBoardPage() {
               },
               {
                 name: "Dr. Robert Barlow",
-                role: "Board Member",
+                role: "Founding Head of Operations",
                 quote:
                   "I joined Zenith because I know what it means to need a school that believes in you. Strong governance is how we protect that promise for every student who walks through these doors.",
               },
@@ -227,10 +228,20 @@ export default function OurBoardPage() {
         </Section>
       )}
 
-      <Section eyebrow="Founding Board" title="Meet the founding board." bg="ion-soft">
+      <Section eyebrow="Governing Board" title="Meet the founding board." bg="white">
         <p className="text-base md:text-lg text-midnight-75 max-w-3xl">
-          Preview each board member&apos;s background. Use &ldquo;Read more&rdquo; to expand the full bio.
+          Community-rooted leaders bringing legal, financial, instructional, and partnership
+          expertise to Zenith&apos;s governance. Use &ldquo;Read more&rdquo; to expand each bio.
         </p>
+        <div className="mt-8 overflow-hidden rounded-3xl border border-ion bg-ion-soft">
+          <Image
+            src="/board-group.jpeg"
+            alt="Zenith College and Career Prep founding board group photo"
+            width={1600}
+            height={1067}
+            className="w-full h-auto object-cover"
+          />
+        </div>
         <div className="mt-8 grid gap-6 md:grid-cols-2 items-start">
           {BOARD.map((m) => (
             <BoardMemberCard key={m.name} member={m} />
