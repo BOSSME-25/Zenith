@@ -5,18 +5,18 @@ import { InterestListCta } from "@/components/InterestListCta";
 import { EnrollmentPopup } from "@/components/EnrollmentPopup";
 import { JsonLd } from "@/components/JsonLd";
 import { MetaPixel } from "@/components/MetaPixel";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { PUBLIC_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const ORGANIZATION_SCHEMA = {
   "@context": "https://schema.org",
-  "@type": "EducationalOrganization",
+  "@type": "HighSchool",
   name: SITE_NAME,
-  alternateName: "Zenith Prep",
+  alternateName: ["Zenith Prep", "Zenith CCP"],
   url: SITE_URL,
   logo: `${SITE_URL}/brand/zenith-mark.png`,
   slogan: "Elevating Every Future",
   description:
-    "Zenith College and Career Prep is an early college STEAM high school designed with the Maryvale community of Phoenix, Arizona. Approved by the Arizona State Board for Charter Schools. Opening with its first class of ninth graders in August 2027.",
+    "Zenith College and Career Prep is a tuition-free public charter high school in the Maryvale community of Phoenix, Arizona, with early college, STEAM and career pathways. Approved by the Arizona State Board for Charter Schools. Opening with its first class of ninth graders in August 2027.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Phoenix",
@@ -24,6 +24,8 @@ const ORGANIZATION_SCHEMA = {
     addressCountry: "US",
   },
   areaServed: "Maryvale, Phoenix, Arizona",
+  email: PUBLIC_EMAIL,
+  sameAs: ["https://www.instagram.com/zenithcollegeandcareerprep"],
 };
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {

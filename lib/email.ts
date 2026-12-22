@@ -203,7 +203,7 @@ export async function sendCommunityEmails(data: CommunityEmail) {
     "Thank you for standing with Zenith",
     `<p>Hi ${escapeHtml(data.name.split(" ")[0] || data.name)},</p>
      <p>Thank you for joining the Zenith community of supporters. Charter schools rise because communities show up, and your name on this list is part of how we show that Maryvale is behind this school.</p>
-     <p>We'll be in touch with the kinds of updates you asked for. If you'd like to do more — share Zenith with a neighbor, invite us to a community gathering, or simply reply to this email with ideas.</p>
+     <p>We'll be in touch with the kinds of updates you asked for. If you'd like to do more, you can share Zenith with a neighbor, invite us to a community gathering, or simply reply to this email with ideas.</p>
      ${closingSignature}`,
   );
   const results = await Promise.all([
@@ -240,7 +240,7 @@ export async function sendPartnerEmails(data: PartnerEmail) {
   const confirmHtml = shell(
     "Thank you for reaching out about partnership",
     `<p>Hi ${escapeHtml(data.contact_name.split(" ")[0] || data.contact_name)},</p>
-     <p>Thank you for your interest in partnering with Zenith College and Career Prep. Real-world experience — through internships, mentorship, and community partnerships — is one of the pillars of what we're building. Partners like ${escapeHtml(data.organization)} make that possible.</p>
+     <p>Thank you for your interest in partnering with Zenith College and Career Prep. Real-world experience, through internships, mentorship, and community partnerships, is one of the pillars of what we're building. Partners like ${escapeHtml(data.organization)} make that possible.</p>
      <p>Our team will review your inquiry and follow up to schedule a conversation about how we might work together as Zenith prepares to open in August 2027.</p>
      ${closingSignature}`,
   );
@@ -367,7 +367,7 @@ export async function sendNominationEmails(data: NominationEmail) {
     "Thank you for your nomination",
     `<p>Hi ${escapeHtml(data.nominator_name.split(" ")[0] || data.nominator_name)},</p>
      <p>Thank you for nominating <strong>${escapeHtml(data.nominee_name)}</strong>. Our team reviews every nomination by hand.</p>
-     <p>If we move forward, we'll reach out before anything is published — we always confirm consent first, and for current students that means a parent or guardian signs off.</p>
+     <p>If we move forward, we'll reach out before anything is published. We always confirm consent first, and for current students that means a parent or guardian signs off.</p>
      ${closingSignature}`,
   );
   const results = await Promise.all([

@@ -40,7 +40,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata = {
   title: "School Model",
   description:
-    "A day in the life of a Zenith scholar — rigorous academics, advisory, Elevate, career-connected learning, financial literacy, and student life.",
+    "A day in the life of a Zenith scholar: rigorous academics, advisory, Elevate, career-connected learning, financial literacy, and student life.",
 };
 
 const ACADEMICS = [

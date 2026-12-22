@@ -6,7 +6,7 @@ import { NominationForm } from "@/components/forms/NominationForm";
 export const metadata = {
   title: "Nominate a Comet",
   description:
-    "Nominate a Zenith student or graduate whose milestone deserves recognition — dual enrollment, a CTE certification, AP achievement, or a story worth telling.",
+    "Nominate a Zenith student or graduate whose milestone deserves recognition: dual enrollment, a CTE certification, AP achievement, or a story worth telling.",
   alternates: { canonical: "/alumni/nominate" },
 };
 
@@ -35,7 +35,7 @@ export default function NominatePage() {
               <p className="text-sm font-semibold text-midnight">How we handle nominations</p>
               <p className="mt-1.5 text-sm leading-relaxed text-midnight-75">
                 Nothing is published automatically. Every nomination goes to our team for review,
-                and we confirm consent before a profile goes live — for students under 18, that
+                and we confirm consent before a profile goes live. For students under 18, that
                 means a parent or guardian signs off. Your email and any contact details you share
                 stay internal.
               </p>

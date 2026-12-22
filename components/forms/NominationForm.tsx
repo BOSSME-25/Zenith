@@ -161,7 +161,7 @@ export function NominationForm() {
             name="nominee_contact_info"
             rows={3}
             className={inputClass}
-            placeholder="Optional — an email, a parent's phone number, or the staff member who knows them best."
+            placeholder="Optional. An email, a parent's phone number, or the staff member who knows them best."
           />
           <FieldError message={fe.nominee_contact_info} />
         </div>

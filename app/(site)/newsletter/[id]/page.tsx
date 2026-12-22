@@ -22,10 +22,10 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   `;
   const issue = rows[0];
   if (!issue) return { title: "Newsletter" };
-  const title = `The Comet Trail — Issue ${String(issue.issue_number).padStart(2, "0")} (${issue.month_label})`;
+  const title = `The Comet Trail, Issue ${String(issue.issue_number).padStart(2, "0")} (${issue.month_label})`;
   const description =
     issue.hero_text?.trim() ||
-    `${issue.hero_title} — The Comet Trail, the Zenith College and Career Prep newsletter for ${issue.month_label}.`;
+    `${issue.hero_title}. The Comet Trail, the Zenith College and Career Prep newsletter for ${issue.month_label}.`;
   return {
     title,
     description,

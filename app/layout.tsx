@@ -20,14 +20,17 @@ const montserrat = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Zenith College and Career Prep — Elevating Every Future",
+    default: "Zenith College and Career Prep | Charter High School in Maryvale, Phoenix",
     template: "%s · Zenith College and Career Prep",
   },
   description:
-    "Zenith College and Career Prep is an early college STEAM high school designed with the Maryvale community of Phoenix. Approved by the Arizona State Board for Charter Schools. Opening with its first class of ninth graders in August 2027.",
+    "Zenith College and Career Prep is a tuition-free public charter high school in Maryvale, Phoenix, with early college, STEAM and career pathways. Approved by the Arizona State Board for Charter Schools. Opening with its first class of ninth graders in August 2027.",
   keywords: [
+    "Zenith College and Career Prep",
     "Zenith Prep",
+    "Maryvale high school",
     "Maryvale charter school",
+    "charter high school Phoenix",
     "Phoenix early college high school",
     "STEAM high school Arizona",
   ],
@@ -37,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Zenith College and Career Prep",
     description:
-      "An early college STEAM high school designed with the Maryvale community. Elevating Every Future.",
+      "A tuition-free public charter high school in Maryvale, Phoenix, with early college, STEAM and career pathways. Elevating Every Future.",
     type: "website",
     siteName: "Zenith College and Career Prep",
     locale: "en_US",
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Zenith College and Career Prep",
     description:
-      "An early college STEAM high school designed with the Maryvale community. Elevating Every Future.",
+      "A tuition-free public charter high school in Maryvale, Phoenix, with early college, STEAM and career pathways. Elevating Every Future.",
   },
   icons: {
     icon: "/brand/zenith-mark.png",

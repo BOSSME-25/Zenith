@@ -29,7 +29,7 @@ export function Logo({
   height = 64,
   priority = false,
   href = "/",
-  label = "Zenith College and Career Prep — home",
+  label = "Zenith College and Career Prep, home",
 }: LogoProps) {
   const img = (
     <Image

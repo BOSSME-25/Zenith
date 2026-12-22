@@ -13,7 +13,7 @@ const FIRST_GRADUATING_CLASS = 2031;
 export const metadata = {
   title: "Comets in Motion",
   description:
-    "Milestones from Zenith students and alumni — dual enrollment, CTE certifications, and AP achievement. Nominate a Comet whose work deserves recognition.",
+    "Milestones from Zenith students and alumni: dual enrollment, CTE certifications, and AP achievement. Nominate a Comet whose work deserves recognition.",
   alternates: { canonical: "/alumni" },
 };
 
@@ -81,7 +81,7 @@ export default async function AlumniPage({
       <Section titleAs="h1"
         eyebrow="Comets"
         title="Comets in Motion. Comets who've landed."
-        description="Every Zenith scholar is going somewhere. This is where we mark the milestones along the way — college credit earned early, certifications completed, and the paths our graduates build after they leave us."
+        description="Every Zenith scholar is going somewhere. This is where we mark the milestones along the way: college credit earned early, certifications completed, and the paths our graduates build after they leave us."
         bg="white"
       >
         <NominateCta />
@@ -181,7 +181,7 @@ export default async function AlumniPage({
             </p>
             <p className="mt-3 leading-relaxed text-midnight-75">
               Zenith opens with its founding 9th grade class in August 2027. When that cohort walks
-              across the stage, this is where you&apos;ll find them — in college, in apprenticeships,
+              across the stage, this is where you&apos;ll find them: in college, in apprenticeships,
               and in careers across Arizona.
             </p>
           </div>
@@ -202,7 +202,7 @@ export default async function AlumniPage({
               Nominate a student or graduate.
             </p>
             <p className="mt-2 text-white/85 max-w-xl">
-              Anyone can nominate — students, staff, families, and community members. Every
+              Anyone can nominate, including students, staff, families, and community members. Every
               nomination is reviewed by our team, and we confirm consent before publishing anything.
             </p>
           </div>

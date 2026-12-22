@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Zenith College and Career Prep — Elevating Every Future";
+export const alt = "Zenith College and Career Prep, Elevating Every Future";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -46,7 +46,7 @@ export default async function OpengraphImage() {
             textAlign: "center",
           }}
         >
-          Elevating Every Future — an early college STEAM high school in Maryvale, Phoenix
+          Elevating Every Future. An early college STEAM high school in Maryvale, Phoenix
         </div>
       </div>
     ),

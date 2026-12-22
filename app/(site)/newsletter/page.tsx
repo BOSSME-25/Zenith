@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Newsletter",
   description:
-    "The Comet Trail — the Zenith College and Career Prep newsletter. Community milestones, school-design updates, and ways to get involved.",
+    "The Comet Trail is the Zenith College and Career Prep newsletter. Community milestones, school-design updates, and ways to get involved.",
 };
 
 const HIGHLIGHTS = [
@@ -45,7 +45,7 @@ function WatchVideoCallout() {
           New here? Watch a welcome from our founder, Dr. Jay Samant.
         </span>
         <span className="mt-0.5 block text-midnight-75">
-          A short hello on the story behind Zenith — over on Our Story.
+          A short hello on the story behind Zenith, over on Our Story.
         </span>
       </span>
       <ArrowRight
@@ -142,7 +142,7 @@ export default async function NewsletterPage() {
             <p className="eyebrow text-eventide">Past issues</p>
             {older.length === 0 ? (
               <p className="mt-4 text-midnight-75">
-                This is our first issue — the archive will grow from here.
+                This is our first issue. The archive will grow from here.
               </p>
             ) : (
               <ul className="mt-4 space-y-3">
