@@ -49,7 +49,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Who is leading Zenith?",
-    a: "Dr. Jay Samant, BES Fellow and 16-year education leader, leads Zenith with a founding leadership team and a founding governing board. See Our Leadership.",
+    a: "Dr. Jay Samant, BES Fellow and 16-year education leader, leads Zenith with a founding leadership team and a governing board. See Our Leadership.",
   },
   {
     q: "What does STEAM mean?",

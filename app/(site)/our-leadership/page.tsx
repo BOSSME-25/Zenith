@@ -32,7 +32,7 @@ const HEAD_OF_OPERATIONS = {
   role: "Founding Head of Operations",
   photo: "/board/robert-barlow.jpg",
   paragraphs: [
-    "Dr. Robert Barlow is Zenith's Founding Head of Operations. He is an education and people strategy leader whose career spans public charter education, workforce development, nonprofit governance, and military and government service.",
+    "Dr. Robert Barlow is Zenith's Founding Head of Operations. He served on Zenith's founding board before joining the founding leadership team. He is an education and people strategy leader whose career spans public charter education, workforce development, nonprofit governance, and military and government service.",
     "He previously served as Director of Talent for the largest Title I K-8 public charter school network in Arizona, leading talent and people strategy for more than 800 employees serving over 10,000 students statewide. He also serves as Secretary of the Board of Directors at the George Washington Carver Museum and Cultural Center.",
     "Dr. Barlow holds a doctorate in ethical leadership, with research focused on improving outcomes for individuals transitioning out of foster care, informed in part by his own lived experience.",
   ],
@@ -228,20 +228,26 @@ export default function OurLeadershipPage() {
         </Section>
       )}
 
-      <Section eyebrow="Governing Board" title="Meet the founding board." bg="white">
+      <Section eyebrow="Governing Board" title="Meet the governing board." bg="white">
         <p className="text-base md:text-lg text-midnight-75 max-w-3xl">
           Community-rooted leaders bringing legal, financial, instructional, and partnership
           expertise to Zenith&apos;s governance. Use &ldquo;Read more&rdquo; to expand each bio.
         </p>
-        <div className="mt-8 overflow-hidden rounded-3xl border border-ion bg-ion-soft">
-          <Image
-            src="/board-group.jpeg"
-            alt="Zenith College and Career Prep founding board group photo"
-            width={1600}
-            height={1067}
-            className="w-full h-auto object-cover"
-          />
-        </div>
+        <figure className="mt-8">
+          <div className="overflow-hidden rounded-3xl border border-ion bg-ion-soft">
+            <Image
+              src="/board-group.jpeg"
+              alt="Zenith College and Career Prep founding board group photo"
+              width={1600}
+              height={1067}
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <figcaption className="mt-3 text-sm text-midnight-75">
+            Zenith&apos;s founding board. Dr. Robert Barlow (far left) served on the founding board
+            before joining the founding leadership team.
+          </figcaption>
+        </figure>
         <div className="mt-8 grid gap-6 md:grid-cols-2 items-start">
           {BOARD.map((m) => (
             <BoardMemberCard key={m.name} member={m} />
