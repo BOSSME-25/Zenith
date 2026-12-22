@@ -27,9 +27,10 @@ function InstagramIcon({ size = 18 }: { size?: number }) {
 
 const FOOTER_LINKS = [
   { href: "/our-story", label: "Our Story" },
-  { href: "/our-board", label: "Our Board" },
+  { href: "/our-leadership", label: "Our Leadership" },
   { href: "/faq", label: "FAQ" },
   { href: "/updates", label: "Updates" },
+  { href: "/events", label: "Events" },
   { href: "/newsletter", label: "Newsletter" },
   { href: "/alumni", label: "Comets" },
   { href: "/public-meetings", label: "Public Meetings" },

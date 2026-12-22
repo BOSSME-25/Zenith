@@ -45,11 +45,11 @@ const FAQS: Faq[] = [
   },
   {
     q: "How can I support Zenith?",
-    a: "Take the survey, join the interest list, or reach out about partnering. Every action helps us build Zenith with Maryvale and get ready for opening day.",
+    a: "Apply, join the interest list, or reach out about partnering. Every action helps us build Zenith with Maryvale and get ready for opening day.",
   },
   {
     q: "Who is leading Zenith?",
-    a: "Dr. Jay Samant, BES Fellow and 16-year education leader, with a nine-member founding board. See Our Board.",
+    a: "Dr. Jay Samant, BES Fellow and 16-year education leader, leads Zenith with a founding leadership team and a governing board. See Our Leadership.",
   },
   {
     q: "What does STEAM mean?",

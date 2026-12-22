@@ -8,6 +8,7 @@ import { ArrowRight, GraduationCap, Users, Briefcase, Compass, HandHeart, Flag, 
 import { Section } from "@/components/Section";
 import { Reveal } from "@/components/Reveal";
 import { StatCounter } from "@/components/StatCounter";
+import { UpcomingEvents } from "@/components/UpcomingEvents";
 
 const COMMUNITY = [
   { src: "/community/maryvale-planning-committee.jpg", caption: "Maryvale community planning session", span: "lg:col-span-2 lg:row-span-2", pos: "center 40%" },
@@ -113,6 +114,10 @@ const VALUES = [
     body: "Students lead with integrity and shape the future.",
   },
 ];
+
+// Re-checked every five minutes so past events drop off on their own. Saving an
+// event in the admin refreshes the page straight away.
+export const revalidate = 300;
 
 export default function Home() {
   return (
@@ -297,6 +302,8 @@ export default function Home() {
         </div>
       </Section>
 
+      <UpcomingEvents />
+
       <Section eyebrow="In the Community" title="Designed with Maryvale, for Maryvale." bg="ion-soft">
         <p className="text-base md:text-lg leading-relaxed text-midnight max-w-3xl">
           Zenith was designed through direct feedback from Maryvale students, families, educators,
@@ -396,10 +403,10 @@ export default function Home() {
             <ArrowRight size={18} aria-hidden />
           </Link>
           <Link
-            href="/our-board"
+            href="/our-leadership"
             className="inline-flex items-center gap-2 rounded-full border border-ion/60 px-6 py-3 text-sm md:text-base font-semibold text-ion hover:bg-ion hover:text-midnight transition-colors"
           >
-            Meet the founding board
+            Meet our leadership
           </Link>
         </div>
       </Section>

@@ -10,13 +10,14 @@ import { cn } from "@/lib/cn";
 const ABOUT = [
   { href: "/our-story", label: "Our Story" },
   { href: "/school-model", label: "School Model" },
-  { href: "/our-board", label: "Our Board" },
+  { href: "/our-leadership", label: "Our Leadership" },
   { href: "/public-meetings", label: "Public Meetings" },
 ];
 
 const NAV = [
   { href: "/faq", label: "FAQ" },
   { href: "/updates", label: "Updates" },
+  { href: "/events", label: "Events" },
   { href: "/newsletter", label: "Newsletter" },
   { href: "/alumni", label: "Comets" },
   { href: "/contact", label: "Contact" },
@@ -142,7 +143,7 @@ export function Header() {
             College &amp; Career Prep
           </span>
         </Link>
-        <nav className="hidden min-[1080px]:flex items-center gap-7 whitespace-nowrap" aria-label="Primary">
+        <nav className="hidden min-[1140px]:flex items-center gap-5 xl:gap-7 whitespace-nowrap" aria-label="Primary">
           <AboutMenu pathname={pathname} />
           {NAV.map((item) => {
             const active = isActive(pathname, item.href);
@@ -171,7 +172,7 @@ export function Header() {
         </nav>
         <button
           type="button"
-          className="min-[1080px]:hidden inline-flex items-center justify-center rounded-md p-2 text-white hover:bg-midnight-75/30"
+          className="min-[1140px]:hidden inline-flex items-center justify-center rounded-md p-2 text-white hover:bg-midnight-75/30"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-nav"
@@ -184,7 +185,7 @@ export function Header() {
       <div
         id="mobile-nav"
         className={cn(
-          "min-[1080px]:hidden bg-midnight border-t border-midnight-75/30 transition-[max-height,opacity] duration-200 overflow-hidden",
+          "min-[1140px]:hidden bg-midnight border-t border-midnight-75/30 transition-[max-height,opacity] duration-200 overflow-hidden",
           open ? "max-h-[80vh] opacity-100" : "max-h-0 opacity-0",
         )}
         aria-hidden={!open}

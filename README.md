@@ -111,7 +111,7 @@ app/
     layout.tsx
     page.tsx                     # Home
     our-story/page.tsx
-    our-board/page.tsx
+    our-leadership/page.tsx
     faq/page.tsx
     get-involved/page.tsx
     contact/page.tsx
@@ -170,7 +170,7 @@ Tailwind 4 generates utilities from these tokens (e.g. `bg-midnight`, `text-even
 
 Items the site is rendering with placeholder treatments:
 
-1. **Board headshots** — currently rendered as branded silhouettes. Drop final headshots into `/public/board/{firstname-lastname}.jpg`, then wire them into `app/(site)/our-board/page.tsx`.
+1. **Board headshots** — currently rendered as branded silhouettes. Drop final headshots into `/public/board/{firstname-lastname}.jpg`, then wire them into `app/(site)/our-leadership/page.tsx`.
 2. **Full founder + board bios** — currently render "Full bio coming soon." Provide bio copy and we'll switch the placeholder text out.
 3. **Hero photography** — intentionally **not** included (no AI imagery, no unlicensed photography). Currently using a brand-colored SVG comet motif. Replace with licensed photography of Maryvale or community work when available.
 4. **Charter timeline milestones** — `/updates` is empty until the first post is published from `/admin/updates/new`.

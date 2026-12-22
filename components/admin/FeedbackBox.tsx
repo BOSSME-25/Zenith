@@ -126,7 +126,7 @@ export function FeedbackBox() {
             id="fb_page"
             name="page"
             type="text"
-            placeholder="e.g. Our Board, the FAQ, the newsletter"
+            placeholder="e.g. Our Leadership, the FAQ, the newsletter"
             className={inputClass}
           />
           <FieldError message={fe.page} />
