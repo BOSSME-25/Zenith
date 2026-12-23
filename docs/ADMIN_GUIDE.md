@@ -231,6 +231,8 @@ The website publishes the newsletter on the site and collects subscriber emails.
 
 ## 7. Comets: nominations and the recognition page
 
+> **Hidden for now (December 2026).** At the school's request, Comets is out of the website menu and footer until there is athletics, activities and student life content to show. The page still exists at zenithccprep.org/alumni, search engines are asked not to list it, and everything in the admin below still works, so profiles can be prepared ahead of time. Ask BOSS ME Technology to bring it back when you're ready.
+
 The **Comets** page (zenithccprep.org/alumni) recognizes students and graduates. It has two sections: **Comets in Motion** (current students reaching milestones such as dual enrollment or industry certifications) and **Comets Who've Landed** (graduates). Until the first class graduates in 2031, the second section shows a "coming soon" note.
 
 Anyone can nominate a student or graduate at **zenithccprep.org/alumni/nominate**: students, staff, families, and community members. **Nothing is published automatically.** Every nomination comes to you first.
@@ -281,7 +283,7 @@ These are the parts of zenithccprep.org that visitors see. Page wording, photos,
 - **Updates**: the posts you create (section 5)
 - **Events**: upcoming events you post (section 5b), each with its own page, directions, and an Add to Google Calendar button. The next three also show on the homepage
 - **Newsletter**: the latest Comet Trail issue and archive (section 6). It shows a "coming soon" page with a signup box until the first issue is published
-- **Comets**: the recognition page and nomination form (section 7)
+- **Comets**: the recognition page and nomination form (section 7). Hidden from the menu and footer for now
 - **Contact**: reaches the Contacts list in the admin
 
 Two features appear across the site: an **"Opening Fall 2027"** band under the header on every page except the homepage (which carries the same message in its main banner), and a floating **Join the Interest List** button that appears as visitors scroll. Visitors can dismiss the button for the rest of their visit.

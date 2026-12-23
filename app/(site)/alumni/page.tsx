@@ -4,6 +4,7 @@ import { Section } from "@/components/Section";
 import { CometCard, type PublicComet } from "@/components/CometCard";
 import { safeSql } from "@/lib/db";
 import { cn } from "@/lib/cn";
+import { SHOW_COMETS } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -15,6 +16,8 @@ export const metadata = {
   description:
     "Milestones from Zenith students and alumni: dual enrollment, CTE certifications, and AP achievement. Nominate a Comet whose work deserves recognition.",
   alternates: { canonical: "/alumni" },
+  // Hidden from search while the page is out of the menu (see SHOW_COMETS).
+  ...(SHOW_COMETS ? {} : { robots: { index: false, follow: true } }),
 };
 
 // Only published profiles are ever selected, and only the public columns.

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { safeSql } from "@/lib/db";
-import { SITE_URL } from "@/lib/site";
+import { SHOW_COMETS, SITE_URL } from "@/lib/site";
 import { APPLICATION_URL } from "@/lib/enrollment";
 import { listEventSlugs } from "@/lib/events";
 
@@ -22,8 +22,12 @@ const STATIC_ROUTES: Array<{
   { path: "/updates", changeFrequency: "weekly", priority: 0.8 },
   { path: "/events", changeFrequency: "weekly", priority: 0.8 },
   { path: "/newsletter", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/alumni", changeFrequency: "weekly", priority: 0.7 },
-  { path: "/alumni/nominate", changeFrequency: "yearly", priority: 0.5 },
+  ...(SHOW_COMETS
+    ? [
+        { path: "/alumni", changeFrequency: "weekly" as const, priority: 0.7 },
+        { path: "/alumni/nominate", changeFrequency: "yearly" as const, priority: 0.5 },
+      ]
+    : []),
   { path: "/public-meetings", changeFrequency: "weekly", priority: 0.6 },
 ];
 
