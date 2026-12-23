@@ -2,12 +2,14 @@ import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { Section } from "@/components/Section";
 import { NominationForm } from "@/components/forms/NominationForm";
+import { SHOW_COMETS } from "@/lib/site";
 
 export const metadata = {
   title: "Nominate a Comet",
   description:
     "Nominate a Zenith student or graduate whose milestone deserves recognition: dual enrollment, a CTE certification, AP achievement, or a story worth telling.",
   alternates: { canonical: "/alumni/nominate" },
+  ...(SHOW_COMETS ? {} : { robots: { index: false, follow: true } }),
 };
 
 export default function NominatePage() {

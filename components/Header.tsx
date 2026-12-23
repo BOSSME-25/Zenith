@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { SHOW_COMETS } from "@/lib/site";
 
 /** Pages about the school itself, grouped so the bar stays on one line. */
 const ABOUT = [
@@ -19,7 +20,7 @@ const NAV = [
   { href: "/updates", label: "Updates" },
   { href: "/events", label: "Events" },
   { href: "/newsletter", label: "Newsletter" },
-  { href: "/alumni", label: "Comets" },
+  ...(SHOW_COMETS ? [{ href: "/alumni", label: "Comets" }] : []),
   { href: "/contact", label: "Contact" },
 ];
 

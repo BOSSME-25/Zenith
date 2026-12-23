@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Logo } from "./Logo";
 import { APPLICATION_URL, INTEREST_LIST_HREF } from "@/lib/enrollment";
 import { ApplyLink } from "./ApplyLink";
-import { PUBLIC_EMAIL } from "@/lib/site";
+import { PUBLIC_EMAIL, SHOW_COMETS } from "@/lib/site";
 
 function InstagramIcon({ size = 18 }: { size?: number }) {
   return (
@@ -32,7 +32,7 @@ const FOOTER_LINKS = [
   { href: "/updates", label: "Updates" },
   { href: "/events", label: "Events" },
   { href: "/newsletter", label: "Newsletter" },
-  { href: "/alumni", label: "Comets" },
+  ...(SHOW_COMETS ? [{ href: "/alumni", label: "Comets" }] : []),
   { href: "/public-meetings", label: "Public Meetings" },
   { href: "/get-involved", label: "Get Involved" },
   { href: "/contact", label: "Contact" },
