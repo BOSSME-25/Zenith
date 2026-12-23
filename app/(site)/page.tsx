@@ -9,6 +9,8 @@ import { Section } from "@/components/Section";
 import { Reveal } from "@/components/Reveal";
 import { StatCounter } from "@/components/StatCounter";
 import { UpcomingEvents } from "@/components/UpcomingEvents";
+import { PartnerCarousel } from "@/components/PartnerCarousel";
+import { shownPartners } from "@/lib/partners";
 
 const COMMUNITY = [
   { src: "/community/maryvale-planning-committee.jpg", caption: "Maryvale community planning session", span: "lg:col-span-2 lg:row-span-2", pos: "center 40%" },
@@ -80,21 +82,6 @@ const DIFFERENTIATORS = [
     title: "Embedded Intervention and Support",
     body: "Daily Elevate intervention block provides targeted academic support, ELD support, enrichment, tutoring, and acceleration.",
   },
-];
-
-const PARTNERS = [
-  "BES (Build. Excel. Sustain.)",
-  "Harvest Compassion Center",
-  "AZ Leads",
-  "Million Dollar Teacher Project",
-  "Center for the Future of Arizona",
-  "AZ Hispanic Chamber of Commerce",
-  "Phoenix Community Alliance",
-  "Arizona State University",
-  "Grand Canyon University",
-  "Maricopa Community Colleges",
-  "Boys and Girls Club",
-  "YMCA",
 ];
 
 const VALUES = [
@@ -349,16 +336,7 @@ export default function Home() {
       </Section>
 
       <Section eyebrow="Partners" title="Community and strategic partnerships." bg="white">
-        <ul className="flex flex-wrap gap-3">
-          {PARTNERS.map((name) => (
-            <li
-              key={name}
-              className="inline-flex items-center rounded-full bg-ion-soft border border-ion px-4 py-2 text-sm md:text-base font-medium text-midnight"
-            >
-              {name}
-            </li>
-          ))}
-        </ul>
+        <PartnerCarousel partners={shownPartners()} />
         <p className="mt-8 text-sm md:text-base text-midnight-75 max-w-3xl">
           Partnerships include community collaboration, strategic advising, outreach, higher education
           engagement, and ongoing partnership development.

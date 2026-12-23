@@ -274,7 +274,7 @@ Ticking **Available as a mentor** on a profile adds a "Connect with" button to t
 
 These are the parts of zenithccprep.org that visitors see. Page wording, photos, and layout are maintained by BOSS ME Technology in the website's code. To change any of them, send the requested changes to Zenith@bossmenow.com.
 
-- **Home**: the approval banner, the opening date (August 2027, founding 9th grade class), Dr. Samant's welcome video just below the main banner, what makes Zenith different, core values, community, partners
+- **Home**: the approval banner, the opening date (August 2027, founding 9th grade class), Dr. Samant's welcome video just below the main banner, what makes Zenith different, core values, community, and a scrolling partner carousel (visitors can pause it). Partner logos are added by BOSS ME Technology: send new logos to Zenith@bossmenow.com
 - **Our Story**: mission, vision, why now, community engagement, and the welcome video
 - **School Model**: academics, AP courses and dual enrollment, advisory, the Elevate block, career pathways, financial literacy
 - **Our Leadership**: the founding leadership team (Dr. Samant and Dr. Barlow) and the governing board, with expandable bios. The old address, /our-board, forwards here

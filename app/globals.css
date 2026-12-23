@@ -131,3 +131,33 @@
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
+/* Homepage partner carousel (components/PartnerCarousel.tsx). The track holds
+   the list twice and slides left by exactly one copy, so the loop is seamless.
+   Edges fade so logos drift in and out rather than being cut off. */
+@keyframes partner-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 0.5rem)); }
+}
+
+.partner-viewport {
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.partner-track {
+  animation: partner-scroll 80s linear infinite;
+}
+
+.partner-carousel:hover .partner-track,
+.partner-carousel[data-paused] .partner-track {
+  animation-play-state: paused;
+}
+
+/* Reduced motion: no scrolling, one still grid, no pause button. */
+@media (prefers-reduced-motion: reduce) {
+  .partner-viewport { mask-image: none; }
+  .partner-track { animation: none; width: auto; }
+  .partner-track > ul:first-child { flex-wrap: wrap; }
+  .partner-copy,
+  .partner-toggle { display: none; }
+}
