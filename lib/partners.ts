@@ -1,5 +1,6 @@
 /**
- * Organizations in the homepage partner carousel.
+ * Organizations on the homepage: funders and supporters in the scrolling
+ * carousel, and community partners as a list of names.
  *
  * To add a logo: save it as public/partners/<file> (an SVG, or a PNG with a
  * transparent background, at least 400px wide) and set `logo` to
@@ -15,33 +16,33 @@ export type Partner = {
   show?: boolean;
 };
 
-export const PARTNERS: Partner[] = [
-  // Jay's list, December 2026.
-  { name: "AZ Leads" },
-  { name: "Charter School Growth Fund" },
+/** Funders and supporters: the scrolling logo carousel. Order is Jay's. */
+export const FUNDERS: Partner[] = [
   { name: "Stand Together" },
   { name: "BES (Build. Excel. Sustain.)" },
-  // Waiting on the official name from the school.
-  { name: "Andrew Carnegie Foundation", show: false },
-  { name: "Grand Canyon University" },
-  { name: "Arizona State University" },
-  { name: "Maricopa Community Colleges" },
+  { name: "AZ Leads" },
+  { name: "Charter School Growth Fund" },
+  { name: "Road Runners Club of America" },
+  { name: "Z Combinator" },
+  { name: "Andrew Carnegie Foundation" },
+];
+
+/** Community partners: listed by name, no logos. */
+export const COMMUNITY_PARTNERS: Partner[] = [
   { name: "Desert West Community Center" },
   { name: "Harvest Compassion Center" },
   { name: "Maryvale Community Center" },
-  { name: "Road Runners Club of America" },
-  // Waiting on the official name from the school.
-  { name: "Z Combinator", show: false },
+  { name: "Arizona State University" },
+  { name: "Grand Canyon University" },
+  { name: "Maricopa Community Colleges" },
   { name: "YMCA" },
   { name: "Boys & Girls Clubs" },
   { name: "WEST-MEC" },
-
-  // Listed on the site before December 2026 but not on Jay's list. Kept until
-  // the school says whether they come off.
+  // On the site before December 2026. Kept until the school confirms them.
   { name: "Million Dollar Teacher Project" },
   { name: "Center for the Future of Arizona" },
   { name: "AZ Hispanic Chamber of Commerce" },
   { name: "Phoenix Community Alliance" },
 ];
 
-export const shownPartners = () => PARTNERS.filter((p) => p.show !== false);
+export const shown = (list: Partner[]) => list.filter((p) => p.show !== false);

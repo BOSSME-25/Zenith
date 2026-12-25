@@ -12,6 +12,14 @@ const FOUNDER = {
   name: "Dr. Jay Samant",
   role: "Founder and Chief Executive Officer",
   photo: "/board/jay-samant.jpg",
+  // Shared with the permission of the former student, now an adult.
+  moment: {
+    src: "/leadership/jay-samant-graduation.jpg",
+    width: 620,
+    height: 665,
+    alt: "Dr. Jay Samant shaking hands with a former student in a red cap and gown at graduation",
+    caption: "Dr. Samant celebrating with a former student on graduation day.",
+  },
   paragraphs: [
     "Dr. Jay Samant is the Founder and CEO of Zenith College and Career Prep, an early college public charter high school in Maryvale that offers AP courses, dual enrollment, and career pathways, designed to expand college and career opportunities for students in the Maryvale community of Phoenix.",
     "He brings more than 16 years of experience across both K-12 and higher education leadership, focused on expanding access, postsecondary readiness, and opportunity for students.",
@@ -39,7 +47,15 @@ const HEAD_OF_OPERATIONS = {
 };
 
 /** The founding leadership team, shown with the same layout, in this order. */
-const LEADERS = [FOUNDER, HEAD_OF_OPERATIONS];
+type Leader = {
+  name: string;
+  role: string;
+  photo: string;
+  paragraphs: string[];
+  moment?: { src: string; width: number; height: number; alt: string; caption: string };
+};
+
+const LEADERS: Leader[] = [FOUNDER, HEAD_OF_OPERATIONS];
 
 const BOARD: BoardMember[] = [
   {
@@ -170,6 +186,18 @@ export default function OurLeadershipPage() {
                     </p>
                   ))}
                 </div>
+                {leader.moment && (
+                  <figure className="mt-8 max-w-sm">
+                    <Image
+                      src={leader.moment.src}
+                      alt={leader.moment.alt}
+                      width={leader.moment.width}
+                      height={leader.moment.height}
+                      className="w-full h-auto rounded-2xl border border-ion"
+                    />
+                    <figcaption className="mt-3 text-sm text-midnight-75">{leader.moment.caption}</figcaption>
+                  </figure>
+                )}
               </div>
             </article>
           ))}
@@ -236,16 +264,16 @@ export default function OurLeadershipPage() {
         <figure className="mt-8">
           <div className="overflow-hidden rounded-3xl border border-ion bg-ion-soft">
             <Image
-              src="/board-group.jpeg"
-              alt="Zenith College and Career Prep founding board group photo"
-              width={1600}
-              height={1067}
+              src="/leadership/founding-board-interview.jpg"
+              alt="Zenith's founding board in matching Zenith shirts"
+              width={2048}
+              height={1536}
               className="w-full h-auto object-cover"
             />
           </div>
           <figcaption className="mt-3 text-sm text-midnight-75">
-            Zenith&apos;s founding board. Dr. Robert Barlow (far left) served on the founding board
-            before joining the founding leadership team.
+            Zenith&apos;s founding board at the charter capacity interview. Dr. Robert Barlow served
+            on the founding board before joining the founding leadership team.
           </figcaption>
         </figure>
         <div className="mt-8 grid gap-6 md:grid-cols-2 items-start">
