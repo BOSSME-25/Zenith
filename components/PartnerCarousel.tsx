@@ -32,7 +32,7 @@ function Tile({ partner }: { partner: Partner }) {
  * has a pause button for keyboard and touch. With reduced motion turned on,
  * it becomes a still, wrapped grid instead.
  */
-export function PartnerCarousel({ partners }: { partners: Partner[] }) {
+export function PartnerCarousel({ partners, label }: { partners: Partner[]; label: string }) {
   const [paused, setPaused] = useState(false);
   // About four seconds per partner keeps the pace readable at any list length.
   const duration = `${partners.length * 4}s`;
@@ -41,7 +41,7 @@ export function PartnerCarousel({ partners }: { partners: Partner[] }) {
     <div className="partner-carousel relative" data-paused={paused || undefined}>
       <div className="partner-viewport overflow-hidden">
         <div className="partner-track flex w-max gap-4" style={{ animationDuration: duration }}>
-          <ul className="flex gap-4" aria-label="Community and strategic partners">
+          <ul className="flex gap-4" aria-label={label}>
             {partners.map((p) => (
               <li key={p.name}>
                 <Tile partner={p} />
@@ -66,7 +66,7 @@ export function PartnerCarousel({ partners }: { partners: Partner[] }) {
         )}
       >
         {paused ? <Play size={14} aria-hidden /> : <Pause size={14} aria-hidden />}
-        {paused ? "Play partner logos" : "Pause partner logos"}
+        {paused ? "Play logos" : "Pause logos"}
       </button>
     </div>
   );

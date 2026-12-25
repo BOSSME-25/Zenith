@@ -90,7 +90,7 @@ export default function OurStoryPage() {
             It is an access gap.
           </p>
           <p className="mt-6 text-sm md:text-base font-medium tracking-wide text-aurora">
-            Shaped by 200+ conversations with Maryvale families
+            Shaped by hundreds of conversations with Maryvale families through focus groups, town halls, community surveys and community events
           </p>
         </Reveal>
         <div className="mt-12 rounded-3xl bg-midnight-75/30 border border-ion/20 p-8 md:p-10">
@@ -98,7 +98,6 @@ export default function OurStoryPage() {
             variant="dark"
             stats={[
               { value: 300, suffix: "+", label: "Community surveys completed" },
-              { value: 100, suffix: "+", label: "One-on-one family conversations" },
               { value: 15, suffix: "", label: "Community organizations engaged" },
             ]}
           />

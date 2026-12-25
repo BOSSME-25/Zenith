@@ -58,7 +58,7 @@ export default async function UpdatesPage() {
             <p className="eyebrow text-eventide">Coming Soon</p>
             <p className="mt-3 text-xl font-semibold text-midnight">
               {isDbConfigured()
-                ? "We&apos;re preparing the first update."
+                ? "We’re preparing the first update."
                 : "Updates will appear here once the team publishes them."}
             </p>
             <p className="mt-3 text-midnight-75">

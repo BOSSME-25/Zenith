@@ -10,7 +10,7 @@ import { Reveal } from "@/components/Reveal";
 import { StatCounter } from "@/components/StatCounter";
 import { UpcomingEvents } from "@/components/UpcomingEvents";
 import { PartnerCarousel } from "@/components/PartnerCarousel";
-import { shownPartners } from "@/lib/partners";
+import { COMMUNITY_PARTNERS, FUNDERS, shown } from "@/lib/partners";
 
 const COMMUNITY = [
   { src: "/community/maryvale-planning-committee.jpg", caption: "Maryvale community planning session", span: "lg:col-span-2 lg:row-span-2", pos: "center 40%" },
@@ -111,6 +111,24 @@ export default function Home() {
     <>
       <ApprovalBanner />
       <section className="relative overflow-hidden bg-midnight text-white">
+        {/* Zenith's founding board on a rooftop with the Phoenix skyline. The
+            midnight wash keeps the headline readable over the photo. */}
+        {/* On wide screens the photo sits to the right of the headline so the
+            board stays visible; on phones it runs behind the text. */}
+        {/* Zenith's founding board on a rooftop with the Phoenix skyline,
+            full width behind the hero. The midnight wash is heaviest behind
+            the headline so the text stays readable, and lightest on the right. */}
+        <div aria-hidden className="absolute inset-0">
+          <Image
+            src="/board-group.jpeg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_75%]"
+          />
+          <div className="absolute inset-0 bg-midnight/80 lg:bg-transparent lg:bg-gradient-to-r lg:from-midnight/95 lg:via-midnight/75 lg:to-midnight/10" />
+        </div>
         <div className="container-prose relative py-20 md:py-28 lg:py-32 grid gap-12 lg:grid-cols-[1fr_1fr] items-center">
           <div className="max-w-2xl">
             <p className="eyebrow text-ion">A New Kind of High School Is Coming to Maryvale</p>
@@ -175,16 +193,6 @@ export default function Home() {
                 </Link>
               </p>
             )}
-          </div>
-          <div className="relative hidden lg:flex justify-center">
-            <Image
-              src="/brand/zenith-shield-light.png"
-              alt=""
-              width={640}
-              height={792}
-              className="relative drop-shadow-[0_10px_60px_rgba(190,229,238,0.25)] w-full max-w-[28rem] h-auto"
-              priority
-            />
           </div>
         </div>
       </section>
@@ -301,7 +309,6 @@ export default function Home() {
             variant="light"
             stats={[
               { value: 300, suffix: "+", label: "Community surveys completed" },
-              { value: 100, suffix: "+", label: "One-on-one family conversations" },
               { value: 15, suffix: "", label: "Community organizations engaged" },
             ]}
           />
@@ -335,12 +342,24 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section eyebrow="Partners" title="Community and strategic partnerships." bg="white">
-        <PartnerCarousel partners={shownPartners()} />
-        <p className="mt-8 text-sm md:text-base text-midnight-75 max-w-3xl">
-          Partnerships include community collaboration, strategic advising, outreach, higher education
-          engagement, and ongoing partnership development.
-        </p>
+      <Section eyebrow="Funders and Supporters" title="Supporting the launch of Zenith." bg="white">
+        <PartnerCarousel partners={shown(FUNDERS)} label="Funders and supporters" />
+        <div className="mt-14 border-t border-ion pt-12">
+          <p className="eyebrow text-eventide">Community Partners</p>
+          <h3 className="mt-3 text-2xl md:text-3xl font-semibold leading-tight text-midnight max-w-3xl">
+            Working together to serve scholars and families.
+          </h3>
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {shown(COMMUNITY_PARTNERS).map((p) => (
+              <li
+                key={p.name}
+                className="inline-flex items-center rounded-full bg-ion-soft border border-ion px-4 py-2 text-sm md:text-base font-medium text-midnight"
+              >
+                {p.name}
+              </li>
+            ))}
+          </ul>
+        </div>
       </Section>
 
       <Section bg="midnight">
@@ -352,7 +371,7 @@ export default function Home() {
             It is an access gap.
           </p>
           <p className="mt-6 text-sm md:text-base font-medium tracking-wide text-aurora">
-            Shaped by 200+ conversations with Maryvale families
+            Shaped by hundreds of conversations with Maryvale families through focus groups, town halls, community surveys and community events
           </p>
         </Reveal>
         <div className="mt-14 grid gap-8 md:grid-cols-2">
