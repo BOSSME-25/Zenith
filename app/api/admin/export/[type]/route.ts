@@ -2,8 +2,9 @@ import { NextResponse } from "next/server";
 import { accessOf, getSession } from "@/lib/auth";
 import { type Section, canAccess } from "@/lib/admin-access";
 import { safeSql, isDbConfigured } from "@/lib/db";
+import { ensureMediaConsentsTable } from "@/lib/media-consent-server";
 
-const TABLES = ["families", "community", "partners", "surveys", "contacts", "newsletter"] as const;
+const TABLES = ["families", "community", "partners", "surveys", "contacts", "newsletter", "permissions"] as const;
 type AllowedTable = (typeof TABLES)[number];
 
 function csvCell(value: unknown): string {
@@ -46,6 +47,15 @@ async function loadRows(table: AllowedTable): Promise<Array<Record<string, unkno
     }
     case "contacts": {
       const { rows } = await safeSql<Record<string, unknown>>`SELECT * FROM contacts ORDER BY submitted_at DESC`;
+      return rows;
+    }
+    case "permissions": {
+      await ensureMediaConsentsTable();
+      const { rows } = await safeSql<Record<string, unknown>>`
+        SELECT id, created_at, source, guardian_name, student_name, email, phone,
+               consent_media, consent_paid_ads, signature, signed_date, wording_version,
+               withdrawn_at, withdrawn_by, withdrawn_note, wording_text
+        FROM media_consents ORDER BY created_at DESC`;
       return rows;
     }
     case "newsletter": {

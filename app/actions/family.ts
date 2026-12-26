@@ -15,6 +15,8 @@ import {
   familySchema,
   fieldErrorsFromZod,
 } from "@/lib/validators";
+import { readConsent } from "@/lib/media-consent";
+import { saveConsent } from "@/lib/media-consent-server";
 
 export async function submitFamilyForm(
   _prev: ActionState,
@@ -50,11 +52,17 @@ export async function submitFamilyForm(
   };
 
   const parsed = familySchema.safeParse(raw);
-  if (!parsed.success) {
+  // Photo and video permission is optional here; checked together with the
+  // other fields so every problem shows at once.
+  const consent = readConsent(formData, { required: false });
+  if (!parsed.success || !consent.ok) {
     return {
       status: "error",
       message: "Please correct the highlighted fields and try again.",
-      fieldErrors: fieldErrorsFromZod(parsed.error),
+      fieldErrors: {
+        ...(parsed.success ? {} : fieldErrorsFromZod(parsed.error)),
+        ...(consent.ok ? {} : consent.fieldErrors),
+      },
     };
   }
   const data = parsed.data;
@@ -65,17 +73,37 @@ export async function submitFamilyForm(
 
   try {
     if (isDbConfigured()) {
-      const insert = () => safeSql`
+      const insert = () => safeSql<{ id: number }>`
         INSERT INTO families (parent_name, email, phone, student_name, current_grade, expected_grade, zip_code, preferred_contact, preferred_language, looking_forward, how_heard)
         VALUES (${data.parent_name}, ${data.email}, ${data.phone || null}, ${data.student_name}, ${data.current_grade}, ${data.expected_grade}, ${data.zip_code}, ${data.preferred_contact}, ${data.preferred_language}, ${data.looking_forward}, ${data.how_heard || null})
+        RETURNING id
       `;
+      let familyId: number | null = null;
       try {
-        await insert();
+        familyId = (await insert()).rows[0]?.id ?? null;
       } catch (err) {
         // 42703 = undefined column: the new columns have not been added yet.
         if ((err as { code?: string }).code !== "42703") throw err;
         await ensureFamilyColumns();
-        await insert();
+        familyId = (await insert()).rows[0]?.id ?? null;
+      }
+      if (consent.value) {
+        // The family is already saved, so a problem here must not lose the
+        // signup. It is logged loudly instead.
+        try {
+          await saveConsent({
+            source: "interest_form",
+            familyId,
+            guardianName: data.parent_name,
+            studentName: data.student_name,
+            email: data.email,
+            phone: data.phone || null,
+            choice: consent.value,
+          });
+          revalidatePath("/admin/permissions");
+        } catch (err) {
+          console.error("[zenith] Could not save photo permission for family", familyId, err);
+        }
       }
       revalidatePath("/admin/families");
       revalidatePath("/admin");

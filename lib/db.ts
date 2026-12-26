@@ -141,6 +141,31 @@ export const EVENTS_TABLE_SQL = `CREATE TABLE IF NOT EXISTS events (
   )`;
 export const EVENTS_INDEX_SQL = `CREATE INDEX IF NOT EXISTS events_starts_idx ON events (starts_at)`;
 
+/**
+ * Photo and video permission records (lib/media-consent.ts). Each row keeps
+ * the exact wording the family agreed to, so a later wording change never
+ * rewrites what an earlier family signed. Also created on first use.
+ */
+export const MEDIA_CONSENTS_TABLE_SQL = `CREATE TABLE IF NOT EXISTS media_consents (
+    id SERIAL PRIMARY KEY,
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    source TEXT NOT NULL,
+    family_id INTEGER,
+    guardian_name TEXT NOT NULL,
+    student_name TEXT NOT NULL,
+    email TEXT,
+    phone TEXT,
+    consent_media BOOLEAN NOT NULL,
+    consent_paid_ads BOOLEAN NOT NULL,
+    signature TEXT NOT NULL,
+    signed_date DATE NOT NULL,
+    wording_version TEXT NOT NULL,
+    wording_text TEXT NOT NULL,
+    withdrawn_at TIMESTAMPTZ,
+    withdrawn_by TEXT,
+    withdrawn_note TEXT
+  )`;
+
 const CREATE_STATEMENTS = [
   `CREATE TABLE IF NOT EXISTS families (
     id SERIAL PRIMARY KEY,
@@ -386,6 +411,7 @@ const CREATE_STATEMENTS = [
   )`,
   EVENTS_TABLE_SQL,
   EVENTS_INDEX_SQL,
+  MEDIA_CONSENTS_TABLE_SQL,
   `CREATE INDEX IF NOT EXISTS meetings_starts_idx ON meetings (starts_at DESC)`,
   `CREATE INDEX IF NOT EXISTS meeting_documents_meeting_idx ON meeting_documents (meeting_id, kind)`,
   `CREATE INDEX IF NOT EXISTS meeting_audit_meeting_idx ON meeting_audit (meeting_id, at DESC)`,

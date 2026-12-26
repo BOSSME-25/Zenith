@@ -152,6 +152,13 @@ export default function PrivacyPage() {
                 to in high school, and how you heard about us.
               </li>
               <li>
+                <strong className="font-semibold">Photo and video permission (optional):</strong> on the interest
+                list or our separate permission form, which permissions you give, the parent or guardian&apos;s
+                typed signature and the date, the scholar&apos;s name, any contact details you add, and the exact
+                wording you agreed to. Permission can be withdrawn for future use by contacting{" "}
+                admissions@zenithccprep.org.
+              </li>
+              <li>
                 <strong className="font-semibold">Community sign-up:</strong> your name, email, ZIP code, how you
                 relate to the school, and what you would like to hear about.
               </li>

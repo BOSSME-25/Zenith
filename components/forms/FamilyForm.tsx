@@ -6,6 +6,7 @@ import { FieldError, FormStatus, inputClass, labelClass } from "./FormStatus";
 import { SubmitButton } from "./SubmitButton";
 import { useKeptFormAction } from "@/lib/use-kept-form";
 import { BotFields } from "./BotFields";
+import { MediaConsentFields } from "./MediaConsentFields";
 import { useEffect } from "react";
 import { trackPixelEvent } from "@/lib/pixel";
 import { LANGUAGE_OPTIONS, LOOKING_FORWARD_OPTIONS } from "@/lib/validators";
@@ -120,6 +121,7 @@ export function FamilyForm() {
         <textarea id="how_heard" name="how_heard" rows={3} className={inputClass} />
         <FieldError message={fe.how_heard} />
       </div>
+      <MediaConsentFields fieldErrors={fe} />
       <BotFields formId="family" turnstile={false} />
       <div className="flex items-center gap-4">
         <SubmitButton pending={pending} label="Join the Interest List" />

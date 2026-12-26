@@ -8,6 +8,7 @@ import { type Section, ROLE_LABELS, canAccess } from "@/lib/admin-access";
 const NAV: Array<{ href: string; label: string; section: Section }> = [
   { href: "/admin", label: "Dashboard", section: "dashboard" },
   { href: "/admin/families", label: "Families", section: "families" },
+  { href: "/admin/permissions", label: "Photo permissions", section: "permissions" },
   { href: "/admin/community", label: "Community", section: "community" },
   { href: "/admin/partners", label: "Partners", section: "partners" },
   { href: "/admin/contacts", label: "Contacts", section: "contacts" },

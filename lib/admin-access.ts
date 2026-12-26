@@ -9,6 +9,7 @@
 export const SECTIONS = [
   "dashboard",
   "families",
+  "permissions",
   "community",
   "partners",
   "surveys",

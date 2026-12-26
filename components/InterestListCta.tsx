@@ -45,6 +45,8 @@ export function InterestListCta() {
   // an application, the button is Apply Now and is still useful on that page.
   if (!APPLICATION_URL && pathname.startsWith("/get-involved")) return null;
   if (pathname.startsWith("/alumni/nominate")) return null;
+  // Passed around at events; a floating button would only get in the way.
+  if (pathname.startsWith("/photo-permission")) return null;
   // The application page already is the application.
   if (pathname.startsWith("/apply")) return null;
   if (dismissed) return null;

@@ -22,6 +22,7 @@ export type RateScope =
   | "nomination"
   | "contact"
   | "family"
+  | "permission"
   | "community"
   | "partner"
   | "newsletter"

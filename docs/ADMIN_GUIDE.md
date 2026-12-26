@@ -58,6 +58,7 @@ The sidebar has up to fifteen sections. Which ones you see depends on your role 
 |---|---|
 | **Dashboard** | Counts and the five most recent submissions |
 | **Families** | Parents and guardians who joined the interest list to enroll a student: parent name, email, phone, student name, current grade, expected entry grade, ZIP code, and how they heard about Zenith |
+| **Photo permissions** | Photo and video permissions families gave on the interest form or the event form, and any withdrawals (see section 7b) |
 | **Community** | Supporters who signed up: neighbors, educators, allies. Shows their role(s), interests, and ZIP code |
 | **Partners** | Organizations interested in partnering (sponsorships, internships, dual enrollment, and so on): the organization, contact person, and what they bring |
 | **Contacts** | Messages sent through the "Contact us" form: name, email, subject, and message |
@@ -269,6 +270,23 @@ Ticking **Available as a mentor** on a profile adds a "Connect with" button to t
 > **Mentor messages need email set up** (see section 9). Until then, leave this unticked: a message sent through the button would be lost.
 
 ---
+
+## 7b. Photo and video permissions
+
+Families can give photo and video permission in two places:
+
+- **The interest form** (zenithccprep.org/get-involved): an optional section at the bottom. Both boxes start unchecked.
+- **The event form** (zenithccprep.org/photo-permission): a standalone form for community events. Open it on a phone or tablet, or share the link or a QR code. After each family saves, **Start a new form** clears it for the next family. It is not in the website menu or search results.
+
+There are two permissions. The first covers the website, social media, newsletters and school promotional materials. The second, paid digital ads, can only be given together with the first. A parent or guardian types their name as a signature, and the date is filled in automatically.
+
+**Before using a photo or video of a scholar:** open **Photo permissions** in the sidebar, find the scholar, and check that the permission is not withdrawn and covers how you plan to use it. Paid ads need the second permission.
+
+**When a family withdraws permission** (usually by emailing admissions@zenithccprep.org): find the scholar, click **Record a withdrawal**, add a short note, and click **Mark withdrawn**. The record stays, showing what was allowed before and when it ended. Withdrawal covers future use, so stop using that scholar's photos and videos in anything new.
+
+**Export CSV** downloads every record, including the exact wording each family agreed to.
+
+The wording is set by the school. Changing it is a small change for BOSS ME Technology, and every earlier record keeps the wording that family saw.
 
 ## 8. The public site
 
