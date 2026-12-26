@@ -40,14 +40,15 @@ export function NewsletterIssue({ issue }: { issue: IssueData }) {
         </p>
       </header>
 
-      {/* Hero */}
+      {/* Hero. Images show whole, at their own shape: they are often designed
+          graphics with a logo and lettering that cropping would cut off. */}
       <section className="mt-10">
         {issue.hero_image_url && (
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
             src={issue.hero_image_url}
             alt=""
-            className="w-full aspect-[11/5] object-cover rounded-2xl border border-ion"
+            className="block w-full h-auto rounded-2xl border border-ion"
           />
         )}
         <h1 className="mt-7 text-3xl md:text-4xl font-bold leading-tight text-midnight">
@@ -86,7 +87,7 @@ export function NewsletterIssue({ issue }: { issue: IssueData }) {
                 <img
                   src={issue.spotlight_image_url}
                   alt={issue.spotlight_name || "Comet Spotlight"}
-                  className="mt-4 w-full aspect-[4/3] object-cover rounded-xl border border-ion"
+                  className="mt-4 block w-full h-auto rounded-xl border border-ion"
                 />
               )}
               {issue.spotlight_name && (
